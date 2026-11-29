@@ -4,7 +4,7 @@
 
 - O botão **Load default settings** agora carrega a configuração revisada deste arquivo.
 - Atualizei o roster de fallback para os **393 IDs** do HeroDatabase atual.
-- Corrigi o registro de **Bunny Girl Maid Cecilia** (ID c5002, 5★ Earth Soul Weaver). A entrada atual da base externa estava apontando para Uncharted Pioneer Politis.
+- Corrigi o registro de **Bunny Girl Maid Cecilia** (ID c5002, 5★ Earth Soul Weaver, signo Cancer/Crab). A entrada atual da base externa estava apontando para Uncharted Pioneer Politis. O ID e o perfil foram conferidos no Epic7RTAStats atual.
 - Mantive os dados originais do usuário, os campos `dd` e as relações existentes; normalizei IDs antigos e removi apenas referências que não existem no roster atual.
 
 ## Semântica confirmada no código do aplicativo
@@ -61,7 +61,7 @@ As páginas abaixo são guias comunitários de matchup (não material oficial de
 - Zio: https://epic7helper.com/hero/zio/counters
 - Tactical Archetype Coli: https://e7rtabot.com/stats/tactical-archetype-coli
 - Meta sazonal / dados RTA: https://www.epic7rtastats.com/meta
-- Hero roster / ID c5002: https://www.epic7rtastats.com/hero/c5002
+- Bunny Girl Maid Cecilia / Hero ID c5002: https://www.epic7rtastats.com/heroes/c5002?lowData=false
 - Anúncio oficial de Bunny Girl Maid Cecilia: https://store.steampowered.com/news/app/695940/view/527808689769188061
 
 ## Limitações

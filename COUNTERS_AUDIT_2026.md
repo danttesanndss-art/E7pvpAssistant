@@ -128,3 +128,8 @@ Mais oito alvos revistos: Laia, Lone Crescent Bellona, Twisted Eidolon Kayron, H
 ## Revisão em lote — Lote 6 (29/11/2026)
 
 Mais oito alvos revistos: Dragon Bride Senya, Martial Artist Ken, Sylvan Sage Vivian, Afternoon Soak Flan, Landy, Mediator Kawerik, Ran e Sage Baal & Sezan. MA Ken, Sylvan Sage Vivian e Mediator Kawerik ficaram conservadores em `list1` por amostragem pequena. Relatório: `COUNTER_REVIEW_BATCH6_2026.md`.
+
+
+## Revisão em lote — Lote 7 (29/11/2026)
+
+Oito alvos revistos: Specimen Sez, ae-KARINA, Commander Pavel, Lionheart Cermia, Mort, Conqueror Lilias, Designer Lilibet e Eternal Wanderer Ludwig. Para ae-KARINA não foram identificados counters nomeados no guia atual e a amostra é de 15 jogos; todas as relações directas anteriores foram rebaixadas para situacionais, sem inventar nomes. Relatório: `COUNTER_REVIEW_BATCH7_2026.md`.

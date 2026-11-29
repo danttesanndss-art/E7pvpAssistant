@@ -87,7 +87,8 @@
         "frida",
         "lone-wolf-peira",
         "aram",
-        "landy"
+        "landy",
+        "eternal-wanderer-ludwig"
       ],
       "list2": [
         "eda",
@@ -99,7 +100,6 @@
         "amid",
         "architect-laika",
         "requiem-roana",
-        "eternal-wanderer-ludwig",
         "zio"
       ],
       "dd": true
@@ -338,7 +338,8 @@
         "savior-adin",
         "choux",
         "twisted-eidolon-kayron",
-        "landy"
+        "landy",
+        "lionheart-cermia"
       ],
       "dd": true
     },
@@ -376,7 +377,8 @@
         "frieren",
         "milim",
         "savior-adin",
-        "ran"
+        "ran",
+        "specimen-sez"
       ],
       "dd": true
     },
@@ -401,11 +403,10 @@
         "argent-waves-hwayoung",
         "frieren",
         "fern",
-        "celine"
-      ],
-      "list2": [
+        "celine",
         "eternal-wanderer-ludwig"
       ],
+      "list2": [],
       "dd": true
     },
     {
@@ -488,7 +489,9 @@
     {
       "id": "amid",
       "list1": [],
-      "list2": [],
+      "list2": [
+        "mort"
+      ],
       "dd": false
     },
     {
@@ -630,7 +633,9 @@
         "specter-tenebria",
         "briar-witch-iseria",
         "charlotte",
-        "sage-baal-sezan"
+        "sage-baal-sezan",
+        "specimen-sez",
+        "mort"
       ],
       "dd": false
     },
@@ -1037,7 +1042,8 @@
         "nahkwol",
         "new-moon-luna",
         "specter-tenebria",
-        "top-model-luluca"
+        "top-model-luluca",
+        "eternal-wanderer-ludwig"
       ],
       "list2": [
         "eda",
@@ -1045,7 +1051,6 @@
         "challenger-dominiel",
         "roy-mustang",
         "architect-laika",
-        "eternal-wanderer-ludwig",
         "frieren",
         "zio",
         "aubade-ludwig"
@@ -1081,10 +1086,10 @@
         "death-dealer-ray",
         "festive-eda",
         "lone-wolf-peira",
-        "peira"
+        "peira",
+        "conqueror-lilias"
       ],
       "list2": [
-        "conqueror-lilias",
         "nahkwol",
         "young-senya"
       ],
@@ -1186,7 +1191,10 @@
         "celine",
         "lone-crescent-bellona",
         "ran",
-        "sage-baal-sezan"
+        "sage-baal-sezan",
+        "commander-pavel",
+        "lionheart-cermia",
+        "eternal-wanderer-ludwig"
       ],
       "dd": false
     },
@@ -1201,7 +1209,6 @@
         "pavel",
         "roana",
         "sez",
-        "specimen-sez",
         "specter-tenebria",
         "top-model-luluca",
         "violet",
@@ -1256,7 +1263,9 @@
         "lone-crescent-bellona",
         "holiday-yufine",
         "dragon-bride-senya",
-        "afternoon-soak-flan"
+        "afternoon-soak-flan",
+        "specimen-sez",
+        "designer-lilibet"
       ],
       "dd": true
     },
@@ -1375,7 +1384,8 @@
         "ambitious-tywin",
         "last-rider-krau",
         "twisted-eidolon-kayron",
-        "sage-baal-sezan"
+        "sage-baal-sezan",
+        "lionheart-cermia"
       ],
       "list2": [
         "maid-chloe",
@@ -1384,7 +1394,6 @@
         "benevolent-romann",
         "blaze-dingo",
         "angel-of-light-angelica",
-        "lionheart-cermia",
         "architect-laika",
         "blooming-lidica",
         "dragon-king-sharun",
@@ -1482,13 +1491,13 @@
         "infinite-horizon-achates",
         "hellion-lua",
         "death-dealer-ray",
-        "laia"
+        "laia",
+        "conqueror-lilias"
       ],
       "list2": [
         "flan",
         "inferno-khawazu",
         "summertime-iseria",
-        "conqueror-lilias",
         "architect-laika",
         "sea-phantom-politis",
         "witch-of-the-mere-tenebria",
@@ -1782,12 +1791,12 @@
         "witch-of-the-mere-tenebria",
         "navy-captain-landy",
         "abyssal-yufine",
-        "lone-crescent-bellona"
+        "lone-crescent-bellona",
+        "specimen-sez"
       ],
       "list2": [
         "seaside-bellona",
         "solitaria-of-the-snow",
-        "specimen-sez",
         "harsetti",
         "boss-arunka",
         "school-nurse-yulha",
@@ -1796,7 +1805,8 @@
         "blood-moon-haste",
         "jenua",
         "apocalypse-ravi",
-        "maid-chloe"
+        "maid-chloe",
+        "conqueror-lilias"
       ],
       "dd": true
     },
@@ -1879,7 +1889,8 @@
         "estelle",
         "blood-moon-haste",
         "dragon-bride-senya",
-        "landy"
+        "landy",
+        "mort"
       ],
       "dd": false
     },
@@ -1919,11 +1930,11 @@
         "harsetti",
         "hellion-lua",
         "witch-of-the-mere-tenebria",
-        "briar-witch-iseria"
+        "briar-witch-iseria",
+        "conqueror-lilias"
       ],
       "list2": [
         "silver-blade-aramintha",
-        "conqueror-lilias",
         "fumyr"
       ],
       "dd": true
@@ -2010,15 +2021,16 @@
         "festive-eda",
         "lone-wolf-peira",
         "spirit-eye-celine",
-        "new-moon-luna"
+        "new-moon-luna",
+        "eternal-wanderer-ludwig"
       ],
       "list2": [
-        "eternal-wanderer-ludwig",
         "witch-of-the-mere-tenebria",
         "zio",
         "aubade-ludwig",
         "frieren",
-        "setsuka"
+        "setsuka",
+        "conqueror-lilias"
       ],
       "dd": true
     },
@@ -2102,10 +2114,10 @@
         "witch-of-the-mere-tenebria",
         "death-dealer-ray",
         "ambitious-tywin",
-        "sage-baal-sezan"
+        "sage-baal-sezan",
+        "mort"
       ],
       "list2": [
-        "mort",
         "silver-blade-aramintha",
         "shuna",
         "aewinter"
@@ -2253,12 +2265,12 @@
         "lone-crescent-bellona",
         "charlotte",
         "destina",
-        "landy"
+        "landy",
+        "commander-pavel",
+        "designer-lilibet"
       ],
       "list2": [
-        "designer-lilibet",
         "ravi",
-        "commander-pavel",
         "boss-arunka",
         "school-nurse-yulha"
       ],
@@ -2301,13 +2313,13 @@
         "midnight-gala-lilias",
         "jenua",
         "laia",
-        "dragon-bride-senya"
+        "dragon-bride-senya",
+        "eternal-wanderer-ludwig"
       ],
       "list2": [
         "straze",
         "requiem-roana",
         "lethe",
-        "eternal-wanderer-ludwig",
         "inheritor-amiki",
         "genesis-ras",
         "notos",
@@ -2339,10 +2351,10 @@
         "harsetti",
         "violet",
         "martial-artist-ken",
-        "mediator-kawerik"
+        "mediator-kawerik",
+        "mort"
       ],
       "list2": [
-        "mort",
         "straze",
         "summer-break-charlotte",
         "desert-jewel-basar",
@@ -2353,7 +2365,10 @@
         "apocalypse-ravi",
         "choux",
         "twisted-eidolon-kayron",
-        "dragon-bride-senya"
+        "dragon-bride-senya",
+        "specimen-sez",
+        "designer-lilibet",
+        "eternal-wanderer-ludwig"
       ],
       "dd": false
     },
@@ -2452,7 +2467,9 @@
         "choux",
         "twisted-eidolon-kayron",
         "maid-chloe",
-        "afternoon-soak-flan"
+        "afternoon-soak-flan",
+        "lionheart-cermia",
+        "mort"
       ],
       "dd": false
     },
@@ -2588,7 +2605,6 @@
         "straze",
         "spirit-eye-celine",
         "sylvan-sage-vivian",
-        "commander-pavel",
         "eternal-wanderer-ludwig",
         "empyrean-ilynav",
         "bystander-hwayoung",
@@ -2617,7 +2633,11 @@
         "top-model-luluca",
         "lone-crescent-bellona",
         "maid-chloe",
-        "dragon-bride-senya"
+        "dragon-bride-senya",
+        "commander-pavel",
+        "lionheart-cermia",
+        "mort",
+        "designer-lilibet"
       ],
       "dd": true
     },
@@ -2709,7 +2729,8 @@
         "new-moon-luna",
         "navy-captain-landy",
         "landy",
-        "sage-baal-sezan"
+        "sage-baal-sezan",
+        "designer-lilibet"
       ],
       "dd": true
     },
@@ -2809,7 +2830,10 @@
         "twisted-eidolon-kayron",
         "dragon-bride-senya",
         "afternoon-soak-flan",
-        "landy"
+        "landy",
+        "commander-pavel",
+        "lionheart-cermia",
+        "mort"
       ],
       "dd": false
     },
@@ -2879,7 +2903,8 @@
         "jenua",
         "apocalypse-ravi",
         "briar-witch-iseria",
-        "maid-chloe"
+        "maid-chloe",
+        "conqueror-lilias"
       ],
       "dd": true
     },
@@ -3093,10 +3118,10 @@
         "setsuka",
         "afternoon-soak-flan",
         "martial-artist-ken",
-        "sylvan-sage-vivian"
+        "sylvan-sage-vivian",
+        "specimen-sez"
       ],
       "list2": [
-        "specimen-sez",
         "new-kid-adin",
         "fern",
         "argent-waves-hwayoung"
@@ -3131,7 +3156,9 @@
         "jenua",
         "specter-tenebria",
         "briar-witch-iseria",
-        "charlotte"
+        "charlotte",
+        "mort",
+        "conqueror-lilias"
       ],
       "dd": false
     },
@@ -3322,7 +3349,6 @@
       "list1": [
         "hecate",
         "briar-witch-iseria",
-        "specimen-sez",
         "sigret",
         "lilibet",
         "maid-chloe",
@@ -3337,13 +3363,13 @@
         "violet",
         "destina",
         "martial-artist-ken",
-        "sylvan-sage-vivian"
+        "sylvan-sage-vivian",
+        "mort"
       ],
       "list2": [
         "infinite-horizon-achates",
         "bystander-hwayoung",
         "ivana",
-        "mort",
         "aube",
         "politis",
         "dark-corvus",
@@ -3357,7 +3383,13 @@
         "milim",
         "top-model-luluca",
         "twisted-eidolon-kayron",
-        "holiday-yufine"
+        "holiday-yufine",
+        "specimen-sez",
+        "commander-pavel",
+        "lionheart-cermia",
+        "conqueror-lilias",
+        "designer-lilibet",
+        "eternal-wanderer-ludwig"
       ],
       "dd": false
     },
@@ -3432,10 +3464,10 @@
         "afternoon-soak-flan",
         "remnant-violet",
         "savior-adin",
-        "sylvan-sage-vivian"
+        "sylvan-sage-vivian",
+        "specimen-sez"
       ],
       "list2": [
-        "specimen-sez",
         "nahkwol"
       ],
       "dd": true
@@ -3529,7 +3561,9 @@
         "young-senya",
         "midnight-gala-lilias",
         "monarch-of-the-sword-iseria",
-        "top-model-luluca"
+        "top-model-luluca",
+        "commander-pavel",
+        "designer-lilibet"
       ],
       "dd": false
     },
@@ -3596,7 +3630,8 @@
         "belian",
         "setsuka",
         "violet",
-        "laia"
+        "laia",
+        "conqueror-lilias"
       ],
       "list2": [
         "alencia",
@@ -3604,7 +3639,6 @@
         "seaside-bellona",
         "silver-blade-aramintha",
         "purrgis",
-        "conqueror-lilias",
         "sea-phantom-politis",
         "festive-eda"
       ],
@@ -3621,10 +3655,10 @@
         "lady-of-the-scales",
         "jenua",
         "sylvan-sage-vivian",
-        "mediator-kawerik"
+        "mediator-kawerik",
+        "commander-pavel"
       ],
       "list2": [
-        "commander-pavel",
         "straze",
         "zahhak",
         "belian",
@@ -3639,7 +3673,8 @@
         "perfumer-byblis",
         "bunny-girl-mafia-yufine",
         "dragon-bride-senya",
-        "sage-baal-sezan"
+        "sage-baal-sezan",
+        "mort"
       ],
       "dd": false
     },
@@ -3686,7 +3721,8 @@
         "jenua",
         "briar-witch-iseria",
         "maid-chloe",
-        "sage-baal-sezan"
+        "sage-baal-sezan",
+        "mort"
       ],
       "dd": true
     },
@@ -3744,7 +3780,12 @@
         "holiday-yufine",
         "charlotte",
         "afternoon-soak-flan",
-        "ran"
+        "ran",
+        "commander-pavel",
+        "lionheart-cermia",
+        "conqueror-lilias",
+        "designer-lilibet",
+        "eternal-wanderer-ludwig"
       ],
       "dd": false
     },
@@ -3989,7 +4030,10 @@
         "peira",
         "milim",
         "specter-tenebria",
-        "lone-crescent-bellona"
+        "lone-crescent-bellona",
+        "specimen-sez",
+        "commander-pavel",
+        "eternal-wanderer-ludwig"
       ],
       "dd": true
     },
@@ -4046,7 +4090,8 @@
         "setsuka",
         "choux",
         "holiday-yufine",
-        "sage-baal-sezan"
+        "sage-baal-sezan",
+        "specimen-sez"
       ],
       "dd": true
     },
@@ -4068,18 +4113,19 @@
         "veronica",
         "festive-eda",
         "death-dealer-ray",
-        "peira"
+        "peira",
+        "eternal-wanderer-ludwig"
       ],
       "list2": [
         "summertime-iseria",
         "conqueror-lilias",
         "amid",
         "nahkwol",
-        "eternal-wanderer-ludwig",
         "midnight-gala-lilias",
         "milim",
         "savior-adin",
-        "top-model-luluca"
+        "top-model-luluca",
+        "commander-pavel"
       ],
       "dd": false
     },
@@ -4137,7 +4183,9 @@
         "tidal-rift-elvira",
         "abyssal-yufine",
         "hellion-lua",
-        "afternoon-soak-flan"
+        "afternoon-soak-flan",
+        "commander-pavel",
+        "lionheart-cermia"
       ],
       "dd": true
     },
@@ -4220,10 +4268,10 @@
         "eternal-wanderer-ludwig",
         "jenua",
         "shalltear",
-        "celine"
+        "celine",
+        "specimen-sez"
       ],
       "list2": [
-        "specimen-sez",
         "aewinter",
         "witch-of-the-mere-tenebria"
       ],
@@ -4330,14 +4378,14 @@
         "lone-crescent-bellona",
         "twisted-eidolon-kayron",
         "charlotte",
-        "dragon-bride-senya"
+        "dragon-bride-senya",
+        "aekarina"
       ],
       "list2": [
         "dark-corvus",
         "fallen-cecilia",
         "edward-elric",
         "roy-mustang",
-        "aekarina",
         "urban-shadow-choux",
         "shalltear",
         "monarch-of-the-sword-iseria"
@@ -4354,7 +4402,8 @@
         "abyssal-yufine",
         "death-dealer-ray",
         "jenua",
-        "ran"
+        "ran",
+        "designer-lilibet"
       ],
       "dd": false
     },
@@ -4376,11 +4425,10 @@
         "last-piece-karin",
         "midnight-gala-lilias",
         "new-moon-luna",
-        "hellion-lua"
-      ],
-      "list2": [
+        "hellion-lua",
         "conqueror-lilias"
       ],
+      "list2": [],
       "dd": false
     },
     {
@@ -4443,16 +4491,16 @@
         "aria",
         "last-rider-krau",
         "charlotte",
-        "kise"
+        "kise",
+        "conqueror-lilias",
+        "eternal-wanderer-ludwig"
       ],
       "list2": [
         "flan",
         "auxiliary-lots",
         "general-purrgis",
         "closer-charles",
-        "conqueror-lilias",
         "architect-laika",
-        "eternal-wanderer-ludwig",
         "sea-phantom-politis",
         "empyrean-ilynav"
       ],
@@ -4488,7 +4536,10 @@
         "savior-adin",
         "apocalypse-ravi",
         "setsuka",
-        "choux"
+        "choux",
+        "specimen-sez",
+        "designer-lilibet",
+        "eternal-wanderer-ludwig"
       ],
       "dd": false
     },
@@ -4510,11 +4561,11 @@
         "shalltear",
         "frieren",
         "midnight-gala-lilias",
-        "spirit-eye-celine"
+        "spirit-eye-celine",
+        "lionheart-cermia"
       ],
       "list2": [
-        "tempest-surin",
-        "lionheart-cermia"
+        "tempest-surin"
       ],
       "dd": true
     },
@@ -4562,7 +4613,8 @@
         "successor-taeyou",
         "aram",
         "infinite-horizon-achates",
-        "jenua"
+        "jenua",
+        "conqueror-lilias"
       ],
       "list2": [
         "desert-jewel-basar",
@@ -4574,7 +4626,6 @@
         "righteous-thief-roozid",
         "emilia",
         "angel-of-light-angelica",
-        "conqueror-lilias",
         "architect-laika",
         "requiem-roana",
         "sea-phantom-politis",
@@ -4685,11 +4736,10 @@
         "hellion-lua",
         "bystander-hwayoung",
         "boss-arunka",
-        "belian"
-      ],
-      "list2": [
+        "belian",
         "lionheart-cermia"
       ],
+      "list2": [],
       "dd": true
     },
     {
@@ -4926,13 +4976,13 @@
         "choux",
         "lone-crescent-bellona",
         "twisted-eidolon-kayron",
-        "martial-artist-ken"
+        "martial-artist-ken",
+        "mort"
       ],
       "list2": [
         "alencia",
         "archdemons-shadow",
         "charles",
-        "mort",
         "seaside-bellona",
         "solitaria-of-the-snow",
         "armin",
@@ -4982,7 +5032,6 @@
         "argent-waves-hwayoung",
         "rinak",
         "afternoon-soak-flan",
-        "commander-pavel",
         "spirit-eye-celine",
         "straze",
         "belian",
@@ -5003,7 +5052,10 @@
         "specter-tenebria",
         "top-model-luluca",
         "choux",
-        "lone-crescent-bellona"
+        "lone-crescent-bellona",
+        "commander-pavel",
+        "lionheart-cermia",
+        "eternal-wanderer-ludwig"
       ],
       "dd": false
     },
@@ -5167,7 +5219,9 @@
         "peira",
         "specter-tenebria",
         "briar-witch-iseria",
-        "charlotte"
+        "charlotte",
+        "mort",
+        "conqueror-lilias"
       ],
       "dd": false
     },
@@ -5340,7 +5394,13 @@
         "charlotte",
         "afternoon-soak-flan",
         "ran",
-        "sage-baal-sezan"
+        "sage-baal-sezan",
+        "specimen-sez",
+        "commander-pavel",
+        "lionheart-cermia",
+        "conqueror-lilias",
+        "designer-lilibet",
+        "eternal-wanderer-ludwig"
       ],
       "dd": true
     },
@@ -5395,11 +5455,10 @@
         "remnant-violet",
         "savior-adin",
         "violet",
-        "afternoon-soak-flan"
-      ],
-      "list2": [
+        "afternoon-soak-flan",
         "specimen-sez"
       ],
+      "list2": [],
       "dd": true
     },
     {
@@ -5468,7 +5527,10 @@
         "lone-crescent-bellona",
         "holiday-yufine",
         "maid-chloe",
-        "sage-baal-sezan"
+        "sage-baal-sezan",
+        "specimen-sez",
+        "lionheart-cermia",
+        "designer-lilibet"
       ],
       "dd": false
     },
@@ -5523,7 +5585,10 @@
         "zio",
         "violet"
       ],
-      "list2": [],
+      "list2": [
+        "specimen-sez",
+        "eternal-wanderer-ludwig"
+      ],
       "dd": false
     },
     {
@@ -5659,7 +5724,9 @@
         "specter-tenebria",
         "top-model-luluca",
         "choux",
-        "lone-crescent-bellona"
+        "lone-crescent-bellona",
+        "commander-pavel",
+        "eternal-wanderer-ludwig"
       ],
       "dd": true
     },
@@ -5703,7 +5770,9 @@
         "savior-adin",
         "setsuka",
         "twisted-eidolon-kayron",
-        "afternoon-soak-flan"
+        "afternoon-soak-flan",
+        "lionheart-cermia",
+        "mort"
       ],
       "dd": true
     },
@@ -5735,7 +5804,8 @@
         "briar-witch-iseria",
         "setsuka",
         "choux",
-        "afternoon-soak-flan"
+        "afternoon-soak-flan",
+        "mort"
       ],
       "dd": true
     },
@@ -5856,11 +5926,11 @@
         "ocean-breeze-luluca",
         "hellion-lua",
         "maid-chloe",
-        "mediator-kawerik"
+        "mediator-kawerik",
+        "conqueror-lilias"
       ],
       "list2": [
         "desert-jewel-basar",
-        "conqueror-lilias",
         "sea-phantom-politis"
       ],
       "dd": true
@@ -5903,18 +5973,19 @@
         "frieren",
         "wanderer-silk",
         "zio",
-        "mediator-kawerik"
+        "mediator-kawerik",
+        "mort"
       ],
       "list2": [
         "silver-blade-aramintha",
-        "mort",
         "aram",
         "desert-jewel-basar",
         "aubade-ludwig",
         "haru",
         "abyssal-yufine",
         "savior-adin",
-        "twisted-eidolon-kayron"
+        "twisted-eidolon-kayron",
+        "eternal-wanderer-ludwig"
       ],
       "dd": false
     },
@@ -5981,7 +6052,8 @@
         "setsuka",
         "holiday-yufine",
         "afternoon-soak-flan",
-        "ran"
+        "ran",
+        "specimen-sez"
       ],
       "dd": true
     },
@@ -6175,7 +6247,8 @@
       "list2": [
         "aubade-ludwig",
         "arbiter-vildred",
-        "ran"
+        "ran",
+        "designer-lilibet"
       ],
       "dd": true
     },
@@ -6414,11 +6487,10 @@
         "notos",
         "remnant-violet",
         "savior-adin",
-        "violet"
-      ],
-      "list2": [
+        "violet",
         "specimen-sez"
       ],
+      "list2": [],
       "dd": true
     },
     {
@@ -6460,10 +6532,10 @@
         "peira",
         "ran",
         "martial-artist-ken",
-        "mediator-kawerik"
+        "mediator-kawerik",
+        "conqueror-lilias"
       ],
       "list2": [
-        "conqueror-lilias",
         "rinak"
       ],
       "dd": true

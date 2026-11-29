@@ -143,3 +143,8 @@ Mais oito alvos revistos: Ravi, Silver Blade Aramintha, Urban Shadow Choux, Zahh
 ## Revisão em lote — Lote 9 (29/11/2026)
 
 Mais oito alvos revistos: Genesis Ras, Diene, Politis, Seaside Bellona, Solitaria of the Snow, Witch of the Mere Tenebria, Dark Corvus e ae-WINTER. Counters nomeados foram aplicados em `list2` para seis alvos. Seaside Bellona foi mantida conservadora por apenas 66 partidas; ae-WINTER não tem counters hero-específicos nomeados na fonte atual, então as relações diretas antigas foram rebaixadas para possíveis. Relatório: `COUNTER_REVIEW_BATCH9_2026.md`.
+
+
+## Revisão em lote — Lote 10 (29/11/2026)
+
+Mais oito alvos revistos: Roy Mustang, Shalltear, Cidd, Fairytale Tenebria, Faithless Lidica, Fallen Cecilia, Tempest Surin e Basar. Cidd, Faithless Lidica, Fallen Cecilia e Basar foram alinhados às listas nominativas “Countered by”. Roy Mustang, Shalltear e Fairytale Tenebria foram mantidos como situacionais devido a amostras de 6, 16 e 13 partidas, respectivamente. Tempest Surin ficou conservadora porque a fonte atual disponível para Surin corresponde a outra variante. Relatório: `COUNTER_REVIEW_BATCH10_2026.md`.

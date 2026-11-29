@@ -1,0 +1,6090 @@
+{
+  "tags": [
+    {
+      "id": "155bcb8b6df",
+      "name": "mitigation",
+      "assigned": [
+        "aegiselle"
+      ]
+    }
+  ],
+  "units": [
+    {
+      "id": "achates",
+      "list1": [
+        "aramintha",
+        "baal-sezan",
+        "basar",
+        "briar-witch-iseria",
+        "dizzy",
+        "holiday-yufine",
+        "mui",
+        "tenebria",
+        "researcher-carrot",
+        "sharun",
+        "archdemons-shadow"
+      ],
+      "list2": [],
+      "dd": false
+    },
+    {
+      "id": "adventurer-ras",
+      "list1": [
+        "ambitious-tywin",
+        "celine",
+        "kise",
+        "remnant-violet",
+        "specter-tenebria",
+        "top-model-luluca",
+        "assassin-cidd",
+        "cidd",
+        "rimuru",
+        "milim",
+        "spirit-eye-celine",
+        "zahhak",
+        "hwayoung",
+        "zio",
+        "eternal-wanderer-ludwig",
+        "jenua"
+      ],
+      "list2": [],
+      "dd": false
+    },
+    {
+      "id": "aeningning",
+      "list1": [
+        "adventurer-ras",
+        "aekarina",
+        "aither",
+        "angelica",
+        "aria",
+        "blood-moon-haste",
+        "cecilia",
+        "diene",
+        "dominiel",
+        "eaton",
+        "emilia",
+        "ervalen",
+        "guider-aither",
+        "helen",
+        "hwayoung",
+        "kizuna-ai",
+        "lucy",
+        "luluca",
+        "mediator-kawerik",
+        "ray",
+        "researcher-carrot",
+        "ruele-of-light",
+        "senya",
+        "shuna",
+        "last-rider-krau",
+        "infinite-horizon-achates",
+        "fallen-cecilia"
+      ],
+      "list2": [
+        "unbound-knight-arowell"
+      ],
+      "dd": false
+    },
+    {
+      "id": "aewinter",
+      "list1": [
+        "achates",
+        "aeningning",
+        "ains",
+        "aither",
+        "amid",
+        "angelic-montmorancy",
+        "apocalypse-ravi",
+        "arunka",
+        "assassin-cidd",
+        "conqueror-lilias",
+        "death-dealer-ray",
+        "desert-jewel-basar",
+        "emilia",
+        "flan",
+        "kizuna-ai",
+        "lucy",
+        "magic-scholar-doris",
+        "maid-chloe",
+        "mascot-hazel",
+        "mediator-kawerik",
+        "pirate-captain-flan",
+        "roy-mustang",
+        "summertime-iseria",
+        "zahhak",
+        "zio",
+        "shuna",
+        "destina",
+        "ruele-of-light",
+        "tempest-surin",
+        "spirit-eye-celine",
+        "peira",
+        "lionheart-cermia",
+        "yulha",
+        "sharun",
+        "lua",
+        "aekarina",
+        "abigail",
+        "ocean-breeze-luluca",
+        "midnight-gala-lilias",
+        "fumyr",
+        "jenua",
+        "shalltear",
+        "frieren"
+      ],
+      "list2": [
+        "falconer-kluri",
+        "sylvan-sage-vivian",
+        "laia"
+      ],
+      "dd": true
+    },
+    {
+      "id": "alencia",
+      "list1": [
+        "blood-moon-haste",
+        "diene",
+        "last-rider-krau",
+        "maid-chloe",
+        "mediator-kawerik",
+        "seaside-bellona",
+        "aria",
+        "urban-shadow-choux",
+        "blooming-lidica",
+        "albedo",
+        "dragon-bride-senya",
+        "empyrean-ilynav",
+        "disciplinary-prefect-aria",
+        "genesis-ras"
+      ],
+      "list2": [
+        "apocalypse-ravi",
+        "choux",
+        "dark-corvus",
+        "krau",
+        "yulha",
+        "lethe",
+        "laia",
+        "young-senya"
+      ],
+      "dd": true
+    },
+    {
+      "id": "allrounder-wanda",
+      "list1": [
+        "remnant-violet",
+        "specimen-sez",
+        "violet",
+        "assassin-cartuja",
+        "mirsa",
+        "savior-adin"
+      ],
+      "list2": [],
+      "dd": true
+    },
+    {
+      "id": "ambitious-tywin",
+      "list1": [
+        "basar",
+        "cerise",
+        "dizzy",
+        "fairytale-tenebria",
+        "mui",
+        "politis",
+        "ravi",
+        "seaside-bellona",
+        "silver-blade-aramintha",
+        "solitaria-of-the-snow",
+        "tenebria",
+        "doll-maker-pearlhorizon",
+        "researcher-carrot",
+        "belian",
+        "ran",
+        "shuna",
+        "peira",
+        "aria",
+        "blooming-lidica",
+        "festive-eda",
+        "hellion-lua",
+        "disciplinary-prefect-aria",
+        "witch-of-the-mere-tenebria"
+      ],
+      "list2": [
+        "briar-witch-iseria",
+        "sage-baal-sezan",
+        "nahkwol"
+      ],
+      "dd": false
+    },
+    {
+      "id": "angel-of-light-angelica",
+      "list1": [
+        "alencia",
+        "basar",
+        "briar-witch-iseria",
+        "cecilia",
+        "cerise",
+        "dark-corvus",
+        "diene",
+        "eda",
+        "elena",
+        "ervalen",
+        "faithless-lidica",
+        "fallen-cecilia",
+        "kayron",
+        "kise",
+        "ludwig",
+        "maid-chloe",
+        "mediator-kawerik",
+        "seaside-bellona",
+        "solitaria-of-the-snow",
+        "vivian",
+        "assassin-coli",
+        "benevolent-romann",
+        "blood-blade-karin",
+        "crimson-armin",
+        "dominiel",
+        "general-purrgis",
+        "guider-aither",
+        "shooting-star-achates",
+        "sinful-angelica",
+        "adventurer-ras",
+        "allrounder-wanda",
+        "kikirat-v2",
+        "researcher-carrot",
+        "camilla",
+        "closer-charles",
+        "ran",
+        "spirit-eye-celine",
+        "zahhak",
+        "hwayoung",
+        "bad-cat-armin",
+        "commander-pavel",
+        "unbound-knight-arowell",
+        "lone-crescent-bellona",
+        "twisted-eidolon-kayron",
+        "abigail",
+        "last-piece-karin",
+        "navy-captain-landy",
+        "midnight-gala-lilias",
+        "blooming-lidica",
+        "shalltear",
+        "hellion-lua",
+        "harsetti"
+      ],
+      "list2": [
+        "blood-moon-haste",
+        "charlotte",
+        "landy",
+        "last-rider-krau",
+        "blaze-dingo",
+        "rimuru",
+        "shuna",
+        "aria",
+        "dragon-king-sharun"
+      ],
+      "dd": false
+    },
+    {
+      "id": "angelic-montmorancy",
+      "list1": [
+        "archdemons-shadow",
+        "dizzy",
+        "fairytale-tenebria",
+        "mui",
+        "silver-blade-aramintha",
+        "researcher-carrot",
+        "pirate-captain-flan",
+        "sharun",
+        "death-dealer-ray",
+        "beehoo"
+      ],
+      "list2": [],
+      "dd": false
+    },
+    {
+      "id": "apocalypse-ravi",
+      "list1": [
+        "blood-moon-haste",
+        "dark-corvus",
+        "destina",
+        "judge-kise",
+        "last-rider-krau",
+        "chaos-sect-axe",
+        "angel-of-light-angelica",
+        "rimuru",
+        "lionheart-cermia",
+        "edward-elric",
+        "lethe",
+        "laia",
+        "dragon-bride-senya"
+      ],
+      "list2": [],
+      "dd": true
+    },
+    {
+      "id": "archdemons-shadow",
+      "list1": [
+        "alencia",
+        "ambitious-tywin",
+        "apocalypse-ravi",
+        "blood-moon-haste",
+        "briar-witch-iseria",
+        "charlotte",
+        "dark-corvus",
+        "designer-lilibet",
+        "fallen-cecilia",
+        "kayron",
+        "martial-artist-ken",
+        "mort",
+        "ravi",
+        "seaside-bellona",
+        "senya",
+        "specter-tenebria",
+        "violet",
+        "general-purrgis",
+        "troublemaker-crozet",
+        "rem",
+        "angel-of-light-angelica",
+        "belian",
+        "milim",
+        "lionheart-cermia",
+        "edward-elric",
+        "roy-mustang",
+        "savior-adin",
+        "aewinter",
+        "aekarina",
+        "lone-crescent-bellona",
+        "abigail",
+        "requiem-roana",
+        "navy-captain-landy",
+        "urban-shadow-choux",
+        "midnight-gala-lilias",
+        "abyssal-yufine",
+        "dragon-king-sharun",
+        "jenua",
+        "sea-phantom-politis",
+        "shalltear",
+        "dragon-bride-senya",
+        "immortal-wukong",
+        "festive-eda",
+        "fern",
+        "frieren",
+        "setsuka"
+      ],
+      "list2": [
+        "arbiter-vildred",
+        "remnant-violet",
+        "tempest-surin",
+        "spirit-eye-celine",
+        "twisted-eidolon-kayron",
+        "empyrean-ilynav",
+        "hellion-lua",
+        "young-senya"
+      ],
+      "dd": true
+    },
+    {
+      "id": "aria",
+      "list1": [
+        "apocalypse-ravi",
+        "kayron",
+        "ravi",
+        "remnant-violet",
+        "specter-tenebria",
+        "top-model-luluca",
+        "assassin-cartuja",
+        "assassin-coli",
+        "mercedes",
+        "tempest-surin",
+        "adventurer-ras",
+        "chaos-inquisitor",
+        "mirsa",
+        "milim",
+        "spirit-eye-celine",
+        "hwayoung",
+        "savior-adin",
+        "shalltear",
+        "empyrean-ilynav",
+        "afternoon-soak-flan",
+        "fern"
+      ],
+      "list2": [
+        "jenua"
+      ],
+      "dd": true
+    },
+    {
+      "id": "armin",
+      "list1": [
+        "kawerik",
+        "sez",
+        "specter-tenebria",
+        "vildred",
+        "assassin-cidd",
+        "cidd",
+        "wanderer-silk",
+        "ran",
+        "command-model-laika",
+        "peira",
+        "eternal-wanderer-ludwig"
+      ],
+      "list2": [],
+      "dd": true
+    },
+    {
+      "id": "assassin-cidd",
+      "list1": [
+        "celine",
+        "flan",
+        "judge-kise",
+        "kawerik",
+        "kise",
+        "politis",
+        "top-model-luluca",
+        "yufine",
+        "auxiliary-lots",
+        "cidd",
+        "watcher-schuri",
+        "straze",
+        "summertime-iseria",
+        "closer-charles",
+        "zahhak",
+        "commander-pavel",
+        "peira",
+        "ran"
+      ],
+      "list2": [],
+      "dd": true
+    },
+    {
+      "id": "astromancer-elena",
+      "list1": [
+        "archdemons-shadow",
+        "ervalen",
+        "mort",
+        "ravi",
+        "senya",
+        "general-purrgis",
+        "troublemaker-crozet",
+        "kikirat-v2",
+        "belian",
+        "bad-cat-armin",
+        "aria",
+        "savior-adin",
+        "abyssal-yufine",
+        "albedo"
+      ],
+      "list2": [
+        "choux",
+        "martial-artist-ken",
+        "seaside-bellona",
+        "violet",
+        "armin",
+        "purrgis",
+        "rem",
+        "spirit-eye-celine",
+        "twisted-eidolon-kayron",
+        "navy-captain-landy",
+        "setsuka"
+      ],
+      "dd": true
+    },
+    {
+      "id": "belian",
+      "list1": [
+        "basar",
+        "fairytale-tenebria",
+        "kise",
+        "assassin-coli",
+        "auxiliary-lots",
+        "ran",
+        "milim",
+        "spirit-eye-celine",
+        "command-model-laika",
+        "aria",
+        "sylvan-sage-vivian",
+        "zio",
+        "nahkwol",
+        "ruele-of-light",
+        "monarch-of-the-sword-iseria"
+      ],
+      "list2": [
+        "eda",
+        "kawerik",
+        "specter-tenebria",
+        "top-model-luluca",
+        "challenger-dominiel",
+        "roy-mustang",
+        "architect-laika",
+        "eternal-wanderer-ludwig",
+        "new-moon-luna",
+        "frieren",
+        "notos",
+        "faithless-lidica",
+        "chaos-sect-axe",
+        "lisette",
+        "maid-chloe",
+        "ivana",
+        "aram",
+        "schniel",
+        "infinite-horizon-achates",
+        "genesis-ras",
+        "mort",
+        "elena"
+      ],
+      "dd": true
+    },
+    {
+      "id": "blood-blade-karin",
+      "list1": [
+        "arbiter-vildred",
+        "flan",
+        "kise",
+        "operator-sigret",
+        "specter-tenebria",
+        "top-model-luluca",
+        "vildred",
+        "assassin-cidd",
+        "challenger-dominiel",
+        "cidd",
+        "wanderer-silk",
+        "watcher-schuri",
+        "commander-pavel",
+        "eternal-wanderer-ludwig",
+        "jenua",
+        "designer-lilibet"
+      ],
+      "list2": [
+        "celine",
+        "bystander-hwayoung"
+      ],
+      "dd": true
+    },
+    {
+      "id": "blood-moon-haste",
+      "list1": [
+        "celine",
+        "designer-lilibet",
+        "last-rider-krau",
+        "sylvan-sage-vivian",
+        "navy-captain-landy",
+        "midnight-gala-lilias",
+        "dragon-bride-senya",
+        "afternoon-soak-flan",
+        "bystander-hwayoung",
+        "tori",
+        "successor-taeyou"
+      ],
+      "list2": [],
+      "dd": false
+    },
+    {
+      "id": "briar-witch-iseria",
+      "list1": [
+        "apocalypse-ravi",
+        "celine",
+        "charlotte",
+        "destina",
+        "fallen-cecilia",
+        "kise",
+        "landy",
+        "pavel",
+        "roana",
+        "sez",
+        "specimen-sez",
+        "specter-tenebria",
+        "top-model-luluca",
+        "violet",
+        "assassin-cartuja",
+        "assassin-cidd",
+        "challenger-dominiel",
+        "cidd",
+        "crimson-armin",
+        "shooting-star-achates",
+        "tempest-surin",
+        "watcher-schuri",
+        "adventurer-ras",
+        "allrounder-wanda",
+        "chaos-inquisitor",
+        "straze",
+        "closer-charles",
+        "milim",
+        "zahhak",
+        "hwayoung",
+        "aria",
+        "sylvan-sage-vivian",
+        "commander-pavel",
+        "unbound-knight-arowell",
+        "zio",
+        "aewinter",
+        "abigail",
+        "last-piece-karin",
+        "midnight-gala-lilias",
+        "shalltear",
+        "afternoon-soak-flan",
+        "hellion-lua",
+        "setsuka",
+        "fern"
+      ],
+      "list2": [
+        "arbiter-vildred",
+        "blood-moon-haste",
+        "last-rider-krau",
+        "maid-chloe",
+        "remnant-violet",
+        "ruele-of-light",
+        "mercedes",
+        "rimuru",
+        "spirit-eye-celine",
+        "savior-adin",
+        "jenua",
+        "genesis-ras"
+      ],
+      "dd": true
+    },
+    {
+      "id": "celine",
+      "list1": [
+        "desert-jewel-basar",
+        "destina",
+        "lilias",
+        "maid-chloe",
+        "mediator-kawerik",
+        "top-model-luluca",
+        "yuna",
+        "auxiliary-lots",
+        "challenger-dominiel",
+        "sinful-angelica",
+        "falconer-kluri",
+        "emilia",
+        "angel-of-light-angelica",
+        "ran",
+        "shuna",
+        "zahhak",
+        "peira",
+        "pirate-captain-flan",
+        "aria",
+        "moon-bunny-dominiel",
+        "aekarina",
+        "shepherd-jena",
+        "last-piece-karin",
+        "ocean-breeze-luluca",
+        "fumyr",
+        "wandering-prince-cidd",
+        "birgitta",
+        "schniel",
+        "lone-wolf-peira",
+        "infinite-horizon-achates"
+      ],
+      "list2": [
+        "flan",
+        "inferno-khawazu",
+        "summertime-iseria",
+        "conqueror-lilias",
+        "death-dealer-ray",
+        "architect-laika",
+        "laia",
+        "sea-phantom-politis",
+        "hellion-lua",
+        "witch-of-the-mere-tenebria",
+        "aram"
+      ],
+      "dd": true
+    },
+    {
+      "id": "cerise",
+      "list1": [
+        "charlotte",
+        "kayron",
+        "little-queen-charlotte",
+        "ravi",
+        "sage-baal-sezan",
+        "auxiliary-lots",
+        "closer-charles",
+        "roy-mustang",
+        "aekarina",
+        "architect-laika",
+        "twisted-eidolon-kayron",
+        "navy-captain-landy",
+        "eternal-wanderer-ludwig",
+        "empyrean-ilynav"
+      ],
+      "list2": [
+        "general-purrgis",
+        "hellion-lua"
+      ],
+      "dd": false
+    },
+    {
+      "id": "champion-zerato",
+      "list1": [
+        "ambitious-tywin",
+        "baal-sezan",
+        "basar",
+        "briar-witch-iseria",
+        "cerise",
+        "dizzy",
+        "fairytale-tenebria",
+        "holiday-yufine",
+        "mui",
+        "politis",
+        "sage-baal-sezan",
+        "silver-blade-aramintha",
+        "solitaria-of-the-snow",
+        "specter-tenebria",
+        "tenebria",
+        "yufine",
+        "benevolent-romann",
+        "tempest-surin",
+        "researcher-carrot",
+        "summertime-iseria",
+        "angel-of-light-angelica",
+        "belian",
+        "command-model-laika",
+        "peira",
+        "pirate-captain-flan",
+        "aria",
+        "sharun",
+        "death-dealer-ray",
+        "wandering-prince-cidd",
+        "witch-of-the-mere-tenebria"
+      ],
+      "list2": [],
+      "dd": true
+    },
+    {
+      "id": "charlotte",
+      "list1": [
+        "alencia",
+        "top-model-luluca",
+        "assassin-coli",
+        "gunther",
+        "command-model-laika",
+        "arunka",
+        "last-piece-karin",
+        "immortal-wukong"
+      ],
+      "list2": [
+        "diene",
+        "landy",
+        "specter-tenebria",
+        "navy-captain-landy"
+      ],
+      "dd": true
+    },
+    {
+      "id": "choux",
+      "list1": [
+        "cecilia",
+        "charlotte",
+        "holiday-yufine",
+        "ken",
+        "politis",
+        "ravi",
+        "corvus",
+        "mercedes",
+        "adventurer-ras",
+        "ilynav",
+        "hwayoung",
+        "edward-elric",
+        "roy-mustang",
+        "benimaru",
+        "abigail",
+        "shalltear",
+        "stark"
+      ],
+      "list2": [],
+      "dd": true
+    },
+    {
+      "id": "carrot",
+      "list1": [],
+      "list2": [],
+      "dd": false
+    },
+    {
+      "id": "conqueror-lilias",
+      "list1": [],
+      "list2": [],
+      "dd": false
+    },
+    {
+      "id": "dark-corvus",
+      "list1": [
+        "ambitious-tywin",
+        "charlotte",
+        "desert-jewel-basar",
+        "destina",
+        "holiday-yufine",
+        "maid-chloe",
+        "ruele-of-light",
+        "armin",
+        "general-purrgis",
+        "summertime-iseria",
+        "belian",
+        "lionheart-cermia",
+        "aria",
+        "unbound-knight-arowell",
+        "twisted-eidolon-kayron",
+        "immortal-wukong",
+        "witch-of-the-mere-tenebria"
+      ],
+      "list2": [
+        "seaside-bellona",
+        "solitaria-of-the-snow",
+        "specimen-sez",
+        "lone-crescent-bellona",
+        "navy-captain-landy",
+        "abyssal-yufine"
+      ],
+      "dd": true
+    },
+    {
+      "id": "desert-jewel-basar",
+      "list1": [
+        "ambitious-tywin",
+        "archdemons-shadow",
+        "basar",
+        "blood-moon-haste",
+        "cecilia",
+        "cerise",
+        "diene",
+        "ervalen",
+        "kise",
+        "mediator-kawerik",
+        "silver-blade-aramintha",
+        "researcher-carrot",
+        "emilia",
+        "angel-of-light-angelica",
+        "pirate-captain-flan",
+        "zio",
+        "death-dealer-ray",
+        "infinite-horizon-achates",
+        "blooming-lidica",
+        "hellion-lua",
+        "tori",
+        "disciplinary-prefect-aria"
+      ],
+      "list2": [
+        "fallen-cecilia",
+        "adventurer-ras",
+        "shuna",
+        "conqueror-lilias",
+        "peira",
+        "aria",
+        "unbound-knight-arowell",
+        "new-moon-luna"
+      ],
+      "dd": false
+    },
+    {
+      "id": "designer-lilibet",
+      "list1": [
+        "ambitious-tywin",
+        "aramintha",
+        "basar",
+        "cerise",
+        "dizzy",
+        "fairytale-tenebria",
+        "flan",
+        "haste",
+        "holiday-yufine",
+        "mort",
+        "mui",
+        "politis",
+        "sage-baal-sezan",
+        "solitaria-of-the-snow",
+        "tenebria",
+        "researcher-carrot",
+        "angel-of-light-angelica",
+        "ran",
+        "shuna",
+        "peira",
+        "sharun",
+        "astromancer-elena",
+        "aewinter",
+        "death-dealer-ray",
+        "beehoo",
+        "byblis",
+        "blooming-lidica",
+        "dragon-king-sharun",
+        "sea-phantom-politis",
+        "festive-eda",
+        "harsetti",
+        "hellion-lua",
+        "witch-of-the-mere-tenebria"
+      ],
+      "list2": [
+        "briar-witch-iseria",
+        "silver-blade-aramintha",
+        "conqueror-lilias",
+        "fumyr"
+      ],
+      "dd": true
+    },
+    {
+      "id": "destina",
+      "list1": [
+        "aramintha",
+        "basar",
+        "choux",
+        "eda",
+        "operator-sigret",
+        "remnant-violet",
+        "specter-tenebria",
+        "tenebria",
+        "researcher-carrot",
+        "straze",
+        "summertime-iseria",
+        "angel-of-light-angelica",
+        "conqueror-lilias",
+        "unbound-knight-arowell",
+        "savior-adin",
+        "aekarina",
+        "death-dealer-ray",
+        "architect-laika",
+        "nahkwol",
+        "albedo",
+        "new-moon-luna",
+        "festive-eda",
+        "hellion-lua",
+        "harsetti"
+      ],
+      "list2": [],
+      "dd": false
+    },
+    {
+      "id": "diene",
+      "list1": [
+        "designer-lilibet",
+        "holiday-yufine",
+        "kayron",
+        "last-rider-krau",
+        "remnant-violet",
+        "researcher-carrot",
+        "peira",
+        "lionheart-cermia",
+        "yulha",
+        "sylvan-sage-vivian",
+        "edward-elric",
+        "aewinter",
+        "lethe",
+        "navy-captain-landy",
+        "dragon-bride-senya",
+        "new-moon-luna",
+        "inheritor-amiki",
+        "disciplinary-prefect-aria"
+      ],
+      "list2": [
+        "laia",
+        "jenua",
+        "guard-captain-krau",
+        "genesis-ras"
+      ],
+      "dd": false
+    },
+    {
+      "id": "edward-elric",
+      "list1": [
+        "alencia",
+        "ambitious-tywin",
+        "baal-sezan",
+        "baiken",
+        "basar",
+        "briar-witch-iseria",
+        "cerise",
+        "dizzy",
+        "elphelt",
+        "fairytale-tenebria",
+        "haste",
+        "holiday-yufine",
+        "mort",
+        "mui",
+        "politis",
+        "sage-baal-sezan",
+        "silver-blade-aramintha",
+        "solitaria-of-the-snow",
+        "specter-tenebria",
+        "yufine",
+        "benevolent-romann",
+        "general-purrgis",
+        "tempest-surin",
+        "researcher-carrot",
+        "inferno-khawazu",
+        "summertime-iseria",
+        "angel-of-light-angelica",
+        "belian",
+        "command-model-laika",
+        "peira",
+        "pirate-captain-flan",
+        "yulha",
+        "sharun",
+        "zio",
+        "nahkwol",
+        "byblis",
+        "dragon-king-sharun",
+        "festive-eda",
+        "harsetti",
+        "hellion-lua"
+      ],
+      "list2": [
+        "ran"
+      ],
+      "dd": true
+    },
+    {
+      "id": "elena",
+      "list1": [
+        "aramintha",
+        "archdemons-shadow",
+        "basar",
+        "mui",
+        "silver-blade-aramintha",
+        "closer-charles",
+        "peira",
+        "architect-laika",
+        "requiem-roana",
+        "nahkwol",
+        "abyssal-yufine",
+        "byblis",
+        "dragon-bride-senya"
+      ],
+      "list2": [
+        "ran",
+        "new-moon-luna",
+        "briar-witch-iseria"
+      ],
+      "dd": false
+    },
+    {
+      "id": "elphelt",
+      "list1": [],
+      "list2": [],
+      "dd": false
+    },
+    {
+      "id": "emilia",
+      "list1": [],
+      "list2": [],
+      "dd": false
+    },
+    {
+      "id": "faithless-lidica",
+      "list1": [
+        "arbiter-vildred",
+        "blood-moon-haste",
+        "briar-witch-iseria",
+        "celine",
+        "dark-corvus",
+        "designer-lilibet",
+        "kise",
+        "last-rider-krau",
+        "little-queen-charlotte",
+        "mediator-kawerik",
+        "operator-sigret",
+        "top-model-luluca",
+        "straze",
+        "closer-charles",
+        "angel-of-light-angelica",
+        "zahhak",
+        "savior-adin",
+        "death-dealer-ray",
+        "last-piece-karin",
+        "midnight-gala-lilias",
+        "witch-of-the-mere-tenebria"
+      ],
+      "list2": [
+        "zio"
+      ],
+      "dd": false
+    },
+    {
+      "id": "inferno-khawazu",
+      "list1": [
+        "ambitious-tywin",
+        "holiday-yufine",
+        "sez",
+        "chaos-inquisitor",
+        "ran",
+        "peira",
+        "aria",
+        "midnight-gala-lilias",
+        "abyssal-yufine",
+        "jenua"
+      ],
+      "list2": [
+        "cerise",
+        "fairytale-tenebria",
+        "faithless-lidica",
+        "last-rider-krau",
+        "tempest-surin",
+        "spirit-eye-celine"
+      ],
+      "dd": true
+    },
+    {
+      "id": "general-purrgis",
+      "list1": [
+        "basar",
+        "charlotte",
+        "closer-charles",
+        "aria",
+        "commander-pavel",
+        "navy-captain-landy",
+        "immortal-wukong",
+        "nahkwol"
+      ],
+      "list2": [
+        "fairytale-tenebria",
+        "faithless-lidica",
+        "landy",
+        "seaside-bellona",
+        "belian",
+        "zio",
+        "abyssal-yufine",
+        "lone-crescent-bellona",
+        "holiday-yufine",
+        "dizzy",
+        "armin"
+      ],
+      "dd": false
+    },
+    {
+      "id": "violet",
+      "list1": [
+        "ambitious-tywin",
+        "arbiter-vildred",
+        "basar",
+        "dizzy",
+        "judge-kise",
+        "kise",
+        "sage-baal-sezan",
+        "seaside-bellona",
+        "sez",
+        "vildred",
+        "closer-charles",
+        "belian",
+        "ran",
+        "peira",
+        "sylvan-sage-vivian",
+        "summer-break-charlotte",
+        "zio",
+        "requiem-roana",
+        "lethe",
+        "abyssal-yufine",
+        "fern"
+      ],
+      "list2": [
+        "choux",
+        "eda",
+        "fairytale-tenebria",
+        "yuna",
+        "rem"
+      ],
+      "dd": true
+    },
+    {
+      "id": "senya",
+      "list1": [
+        "aewinter",
+        "aria",
+        "choux",
+        "clarissa",
+        "eda",
+        "faithless-lidica",
+        "holiday-yufine",
+        "shepherd-jena",
+        "kise",
+        "martial-artist-ken",
+        "milim",
+        "mirsa",
+        "savior-adin",
+        "sez",
+        "straze",
+        "sylvan-sage-vivian",
+        "tempest-surin",
+        "violet",
+        "last-piece-karin",
+        "cidd",
+        "frieren",
+        "fern",
+        "argent-waves-hwayoung"
+      ],
+      "list2": [],
+      "dd": true
+    },
+    {
+      "id": "peira",
+      "list1": [
+        "blood-moon-haste",
+        "briar-witch-iseria",
+        "cecilia",
+        "eda",
+        "elphelt",
+        "faithless-lidica",
+        "fallen-cecilia",
+        "kawerik",
+        "kayron",
+        "sage-baal-sezan",
+        "blood-blade-karin",
+        "crimson-armin",
+        "adventurer-ras",
+        "milim",
+        "commander-pavel",
+        "astromancer-elena",
+        "aekarina",
+        "amid",
+        "abigail",
+        "last-piece-karin",
+        "navy-captain-landy",
+        "urban-shadow-choux",
+        "shalltear",
+        "hellion-lua"
+      ],
+      "list2": [
+        "charlotte",
+        "flan",
+        "kise",
+        "last-rider-krau",
+        "auxiliary-lots",
+        "general-purrgis",
+        "closer-charles",
+        "conqueror-lilias",
+        "aria",
+        "death-dealer-ray",
+        "architect-laika",
+        "eternal-wanderer-ludwig",
+        "sea-phantom-politis",
+        "empyrean-ilynav"
+      ],
+      "dd": false
+    },
+    {
+      "id": "ran",
+      "list1": [
+        "faithless-lidica",
+        "specter-tenebria",
+        "death-dealer-ray",
+        "nahkwol",
+        "jenua",
+        "hellion-lua"
+      ],
+      "list2": [],
+      "dd": true
+    },
+    {
+      "id": "politis",
+      "list1": [
+        "arbiter-vildred",
+        "destina",
+        "diene",
+        "elena",
+        "faithless-lidica",
+        "maid-chloe",
+        "ruele-of-light",
+        "sage-baal-sezan",
+        "top-model-luluca",
+        "yuna",
+        "blaze-dingo",
+        "challenger-dominiel",
+        "general-purrgis",
+        "kitty-clarissa",
+        "sinful-angelica",
+        "tempest-surin",
+        "captain-rikoris",
+        "inferno-khawazu",
+        "summertime-iseria",
+        "shuna",
+        "zahhak",
+        "peira",
+        "pirate-captain-flan",
+        "aria",
+        "moon-bunny-dominiel",
+        "astromancer-elena",
+        "aeningning",
+        "death-dealer-ray",
+        "beehoo",
+        "amid",
+        "abigail",
+        "last-piece-karin",
+        "ocean-breeze-luluca",
+        "midnight-gala-lilias",
+        "eternal-wanderer-ludwig",
+        "dragon-king-sharun",
+        "laia",
+        "hellion-lua",
+        "successor-taeyou",
+        "aram",
+        "infinite-horizon-achates"
+      ],
+      "list2": [
+        "desert-jewel-basar",
+        "flan",
+        "auxiliary-lots",
+        "rose",
+        "falconer-kluri",
+        "judith",
+        "righteous-thief-roozid",
+        "emilia",
+        "angel-of-light-angelica",
+        "conqueror-lilias",
+        "architect-laika",
+        "requiem-roana",
+        "jenua",
+        "sea-phantom-politis",
+        "lone-wolf-peira"
+      ],
+      "dd": true
+    },
+    {
+      "id": "holiday-yufine",
+      "list1": [
+        "ambitious-tywin",
+        "fairytale-tenebria",
+        "landy",
+        "mui",
+        "pavel",
+        "solitaria-of-the-snow",
+        "specter-tenebria",
+        "assassin-coli",
+        "cidd",
+        "ran",
+        "peira",
+        "aewinter",
+        "requiem-roana",
+        "sea-phantom-politis",
+        "new-moon-luna",
+        "hellion-lua"
+      ],
+      "list2": [
+        "basar",
+        "faithless-lidica",
+        "sage-baal-sezan",
+        "command-model-laika",
+        "zio"
+      ],
+      "dd": true
+    },
+    {
+      "id": "falconer-kluri",
+      "list1": [
+        "dark-corvus",
+        "blood-blade-karin",
+        "lionheart-cermia",
+        "aria",
+        "navy-captain-landy",
+        "abyssal-yufine"
+      ],
+      "list2": [],
+      "dd": false
+    },
+    {
+      "id": "savior-adin",
+      "list1": [
+        "alencia",
+        "ambitious-tywin",
+        "apocalypse-ravi",
+        "arbiter-vildred",
+        "archdemons-shadow",
+        "basar",
+        "cecilia",
+        "dark-corvus",
+        "designer-lilibet",
+        "elphelt",
+        "fairytale-tenebria",
+        "fallen-cecilia",
+        "haste",
+        "holiday-yufine",
+        "kise",
+        "ludwig",
+        "martial-artist-ken",
+        "mediator-kawerik",
+        "mui",
+        "remnant-violet",
+        "sage-baal-sezan",
+        "specimen-sez",
+        "top-model-luluca",
+        "yufine",
+        "cidd",
+        "wanderer-silk",
+        "chaos-sect-axe",
+        "hurado",
+        "inferno-khawazu",
+        "belian",
+        "ran",
+        "command-model-laika",
+        "peira",
+        "pirate-captain-flan",
+        "taeyou",
+        "sharun",
+        "zio",
+        "death-dealer-ray",
+        "urban-shadow-choux",
+        "nahkwol",
+        "jenua",
+        "immortal-wukong",
+        "harsetti",
+        "hellion-lua",
+        "bystander-hwayoung"
+      ],
+      "list2": [
+        "blood-moon-haste",
+        "lone-crescent-bellona",
+        "requiem-roana",
+        "abyssal-yufine"
+      ],
+      "dd": true
+    },
+    {
+      "id": "fallen-cecilia",
+      "list1": [
+        "briar-witch-iseria",
+        "blood-blade-karin",
+        "belian",
+        "aekarina",
+        "abigail",
+        "requiem-roana",
+        "urban-shadow-choux",
+        "dragon-king-sharun",
+        "dragon-bride-senya",
+        "new-moon-luna",
+        "new-kid-adin",
+        "lone-wolf-peira",
+        "tori",
+        "boss-arunka",
+        "lady-of-the-scales"
+      ],
+      "list2": [
+        "senya",
+        "rimuru",
+        "aewinter",
+        "inheritor-amiki",
+        "schniel",
+        "young-senya",
+        "rinak",
+        "witch-of-the-mere-tenebria",
+        "festive-eda"
+      ],
+      "dd": false
+    },
+    {
+      "id": "landy",
+      "list1": [
+        "alencia",
+        "charles",
+        "choux",
+        "desert-jewel-basar",
+        "fallen-cecilia",
+        "kise",
+        "krau",
+        "maid-chloe",
+        "martial-artist-ken",
+        "mort",
+        "roana",
+        "violet",
+        "rimuru",
+        "conqueror-lilias",
+        "command-model-laika",
+        "arunka",
+        "savior-adin",
+        "zio",
+        "ocean-breeze-luluca",
+        "navy-captain-landy",
+        "infinite-horizon-achates",
+        "midnight-gala-lilias"
+      ],
+      "list2": [
+        "apocalypse-ravi",
+        "diene",
+        "last-rider-krau",
+        "mediator-kawerik",
+        "specter-tenebria",
+        "aria",
+        "twisted-eidolon-kayron"
+      ],
+      "dd": true
+    },
+    {
+      "id": "hasol",
+      "list1": [
+        "choux",
+        "ravi",
+        "violet",
+        "armin",
+        "rem",
+        "belian",
+        "aria",
+        "twisted-eidolon-kayron",
+        "lone-crescent-bellona",
+        "spirit-eye-celine"
+      ],
+      "list2": [],
+      "dd": true
+    },
+    {
+      "id": "hwayoung",
+      "list1": [
+        "destina",
+        "lionheart-cermia",
+        "edward-elric",
+        "ocean-breeze-luluca",
+        "abyssal-yufine",
+        "death-dealer-ray",
+        "laia",
+        "designer-lilibet"
+      ],
+      "list2": [],
+      "dd": true
+    },
+    {
+      "id": "judge-kise",
+      "list1": [],
+      "list2": [],
+      "dd": true
+    },
+    {
+      "id": "sylvan-sage-vivian",
+      "list1": [
+        "ambitious-tywin",
+        "aramintha",
+        "celine",
+        "cerise",
+        "elphelt",
+        "fairytale-tenebria",
+        "mui",
+        "operator-sigret",
+        "politis",
+        "remnant-violet",
+        "sage-baal-sezan",
+        "silver-blade-aramintha",
+        "specimen-sez",
+        "specter-tenebria",
+        "tenebria",
+        "top-model-luluca",
+        "researcher-carrot",
+        "inferno-khawazu",
+        "summertime-iseria",
+        "ran",
+        "pirate-captain-flan",
+        "jacko",
+        "commander-pavel",
+        "lua",
+        "death-dealer-ray",
+        "architect-laika",
+        "last-piece-karin",
+        "nahkwol",
+        "eternal-wanderer-ludwig",
+        "blooming-lidica",
+        "dragon-king-sharun",
+        "jenua",
+        "wandering-prince-cidd",
+        "new-moon-luna",
+        "festive-eda",
+        "harsetti",
+        "hellion-lua",
+        "boss-arunka",
+        "robin"
+      ],
+      "list2": [
+        "witch-of-the-mere-tenebria"
+      ],
+      "dd": true
+    },
+    {
+      "id": "zio",
+      "list1": [
+        "basar",
+        "briar-witch-iseria",
+        "eda",
+        "fairytale-tenebria",
+        "flan",
+        "judge-kise",
+        "kawerik",
+        "kise",
+        "solitaria-of-the-snow",
+        "top-model-luluca",
+        "assassin-cidd",
+        "assassin-coli",
+        "cidd",
+        "straze",
+        "angel-of-light-angelica",
+        "rimuru",
+        "zahhak",
+        "death-dealer-ray",
+        "amid",
+        "last-piece-karin",
+        "new-moon-luna",
+        "hellion-lua",
+        "witch-of-the-mere-tenebria",
+        "lisette",
+        "tidal-rift-elvira",
+        "ruele-of-light",
+        "perfumer-byblis",
+        "lady-of-the-scales",
+        "maid-chloe"
+      ],
+      "list2": [
+        "ran",
+        "conqueror-lilias",
+        "peira",
+        "midnight-gala-lilias",
+        "harsetti",
+        "rinak",
+        "belian",
+        "disciplinary-prefect-aria",
+        "sea-phantom-politis",
+        "aube",
+        "tori",
+        "abyssal-yufine",
+        "aki",
+        "genesis-ras",
+        "afternoon-soak-flan",
+        "politis"
+      ],
+      "dd": true
+    },
+    {
+      "id": "kayron",
+      "list1": [
+        "celine",
+        "holiday-yufine",
+        "landy",
+        "top-model-luluca",
+        "yufine",
+        "assassin-cidd",
+        "challenger-dominiel",
+        "watcher-schuri",
+        "milim",
+        "zahhak",
+        "command-model-laika",
+        "roy-mustang",
+        "eternal-wanderer-ludwig",
+        "architect-laika",
+        "blooming-lidica"
+      ],
+      "list2": [],
+      "dd": true
+    },
+    {
+      "id": "ruele-of-light",
+      "list1": [
+        "arbiter-vildred",
+        "kayron",
+        "kise",
+        "operator-sigret",
+        "yufine",
+        "rimuru",
+        "roy-mustang",
+        "savior-adin",
+        "aekarina",
+        "architect-laika",
+        "hellion-lua",
+        "successor-taeyou",
+        "guard-captain-krau",
+        "frieren",
+        "genesis-ras",
+        "argent-waves-hwayoung",
+        "rinak",
+        "afternoon-soak-flan",
+        "commander-pavel",
+        "spirit-eye-celine",
+        "straze",
+        "remnant-violet"
+      ],
+      "list2": [
+        "celine",
+        "midnight-gala-lilias",
+        "jenua",
+        "shalltear"
+      ],
+      "dd": false
+    },
+    {
+      "id": "kise",
+      "list1": [
+        "ambitious-tywin",
+        "charlotte",
+        "last-rider-krau",
+        "mediator-kawerik",
+        "politis",
+        "fighter-maya",
+        "researcher-carrot",
+        "milim",
+        "hwayoung",
+        "edward-elric",
+        "death-dealer-ray",
+        "lone-crescent-bellona",
+        "benimaru",
+        "genesis-ras"
+      ],
+      "list2": [
+        "little-queen-charlotte",
+        "specter-tenebria"
+      ],
+      "dd": true
+    },
+    {
+      "id": "krau",
+      "list1": [
+        "celine",
+        "charlotte",
+        "choux",
+        "last-rider-krau",
+        "little-queen-charlotte",
+        "martial-artist-ken",
+        "remnant-violet",
+        "sez",
+        "specimen-sez",
+        "violet",
+        "fighter-maya",
+        "mercedes",
+        "rimuru",
+        "milim",
+        "lionheart-cermia",
+        "hwayoung",
+        "roy-mustang",
+        "lone-crescent-bellona",
+        "benimaru",
+        "navy-captain-landy",
+        "abyssal-yufine",
+        "setsuka"
+      ],
+      "list2": [],
+      "dd": false
+    },
+    {
+      "id": "command-model-laika",
+      "list1": [
+        "aewinter",
+        "cidd",
+        "faithless-lidica",
+        "kise",
+        "politis",
+        "straze",
+        "watcher-schuri",
+        "zahhak",
+        "little-queen-charlotte"
+      ],
+      "list2": [
+        "zio"
+      ],
+      "dd": false
+    },
+    {
+      "id": "last-rider-krau",
+      "list1": [
+        "archdemons-shadow",
+        "charlotte",
+        "designer-lilibet",
+        "dizzy",
+        "martial-artist-ken",
+        "senya",
+        "yuna",
+        "summer-break-charlotte",
+        "aewinter",
+        "twisted-eidolon-kayron",
+        "navy-captain-landy",
+        "immortal-wukong",
+        "afternoon-soak-flan",
+        "frieren",
+        "genesis-ras"
+      ],
+      "list2": [
+        "ambitious-tywin",
+        "holiday-yufine",
+        "seaside-bellona",
+        "belian",
+        "lone-crescent-bellona",
+        "requiem-roana",
+        "nahkwol",
+        "abyssal-yufine"
+      ],
+      "dd": false
+    },
+    {
+      "id": "lionheart-cermia",
+      "list1": [
+        "archdemons-shadow",
+        "charles",
+        "choux",
+        "ervalen",
+        "lilias",
+        "mort",
+        "politis",
+        "ravi",
+        "remnant-violet",
+        "senya",
+        "sez",
+        "solitaria-of-the-snow",
+        "armin",
+        "benevolent-romann",
+        "champion-zerato",
+        "adventurer-ras",
+        "ilynav",
+        "rem",
+        "helen",
+        "camilla",
+        "command-model-laika",
+        "bad-cat-armin",
+        "aria",
+        "taeyou",
+        "edward-elric",
+        "zio",
+        "lone-crescent-bellona",
+        "twisted-eidolon-kayron",
+        "benimaru",
+        "navy-captain-landy",
+        "abyssal-yufine",
+        "albedo",
+        "afternoon-soak-flan",
+        "hellion-lua",
+        "boss-arunka",
+        "disciplinary-prefect-aria",
+        "witch-of-the-mere-tenebria",
+        "frieren"
+      ],
+      "list2": [
+        "alencia",
+        "fairytale-tenebria",
+        "seaside-bellona",
+        "silver-blade-aramintha",
+        "violet",
+        "purrgis",
+        "belian",
+        "conqueror-lilias",
+        "laia",
+        "sea-phantom-politis",
+        "harsetti",
+        "setsuka",
+        "festive-eda"
+      ],
+      "dd": true
+    },
+    {
+      "id": "little-queen-charlotte",
+      "list1": [
+        "designer-lilibet",
+        "destina",
+        "fallen-cecilia",
+        "maid-chloe",
+        "mediator-kawerik",
+        "remnant-violet",
+        "sez",
+        "champion-zerato",
+        "tempest-surin",
+        "troublemaker-crozet",
+        "chaos-sect-axe",
+        "shadow-knight-pyllis",
+        "spirit-eye-celine",
+        "hasol",
+        "pirate-captain-flan",
+        "roy-mustang",
+        "death-dealer-ray",
+        "lone-crescent-bellona",
+        "requiem-roana",
+        "urban-shadow-choux",
+        "midnight-gala-lilias",
+        "shalltear",
+        "bystander-hwayoung",
+        "disciplinary-prefect-aria"
+      ],
+      "list2": [
+        "apocalypse-ravi",
+        "archdemons-shadow",
+        "blood-moon-haste",
+        "dark-corvus",
+        "martial-artist-ken",
+        "abyssal-yufine"
+      ],
+      "dd": true
+    },
+    {
+      "id": "lua",
+      "list1": [
+        "aekarina",
+        "politis",
+        "violet",
+        "specimen-sez",
+        "moon-bunny-dominiel",
+        "midnight-gala-lilias",
+        "inheritor-amiki"
+      ],
+      "list2": [],
+      "dd": false
+    },
+    {
+      "id": "maid-chloe",
+      "list1": [
+        "aramintha",
+        "basar",
+        "cerise",
+        "fairytale-tenebria",
+        "remnant-violet",
+        "senya",
+        "cidd",
+        "summertime-iseria",
+        "ran",
+        "rimuru",
+        "command-model-laika",
+        "peira",
+        "aewinter",
+        "aekarina",
+        "twisted-eidolon-kayron",
+        "dragon-king-sharun",
+        "dragon-bride-senya",
+        "new-moon-luna",
+        "festive-eda",
+        "harsetti",
+        "inheritor-amiki",
+        "schniel",
+        "young-senya",
+        "lone-wolf-peira",
+        "boss-arunka",
+        "rinak",
+        "witch-of-the-mere-tenebria",
+        "new-kid-adin"
+      ],
+      "list2": [],
+      "dd": false
+    },
+    {
+      "id": "martial-artist-ken",
+      "list1": [
+        "arbiter-vildred",
+        "eda",
+        "ravi",
+        "vildred",
+        "yufine",
+        "mercedes",
+        "ran",
+        "peira",
+        "lionheart-cermia",
+        "immortal-wukong"
+      ],
+      "list2": [
+        "charlotte",
+        "belian",
+        "summer-break-charlotte",
+        "navy-captain-landy",
+        "abyssal-yufine"
+      ],
+      "dd": true
+    },
+    {
+      "id": "mediator-kawerik",
+      "list1": [
+        "archdemons-shadow",
+        "baal-sezan",
+        "basar",
+        "briar-witch-iseria",
+        "cerise",
+        "fairytale-tenebria",
+        "holiday-yufine",
+        "little-queen-charlotte",
+        "mort",
+        "mui",
+        "seaside-bellona",
+        "silver-blade-aramintha",
+        "specimen-sez",
+        "tenebria",
+        "benevolent-romann",
+        "researcher-carrot",
+        "shuna",
+        "conqueror-lilias",
+        "peira",
+        "pirate-captain-flan",
+        "aria",
+        "death-dealer-ray",
+        "midnight-gala-lilias",
+        "blooming-lidica",
+        "dragon-king-sharun",
+        "wandering-prince-cidd",
+        "birgitta",
+        "festive-eda",
+        "harsetti",
+        "genesis-ras"
+      ],
+      "list2": [
+        "ambitious-tywin",
+        "sage-baal-sezan",
+        "angel-of-light-angelica",
+        "new-moon-luna",
+        "hellion-lua"
+      ],
+      "dd": false
+    },
+    {
+      "id": "sinful-angelica",
+      "list1": [
+        "apocalypse-ravi",
+        "arbiter-vildred",
+        "blood-moon-haste",
+        "destina",
+        "maid-chloe",
+        "ruele-of-light",
+        "mercedes",
+        "spirit-eye-celine",
+        "new-moon-luna"
+      ],
+      "list2": [],
+      "dd": false
+    },
+    {
+      "id": "mercedes",
+      "list1": [
+        "basar",
+        "celine",
+        "holiday-yufine",
+        "judge-kise",
+        "specter-tenebria",
+        "challenger-dominiel",
+        "command-model-laika",
+        "commander-pavel",
+        "arunka",
+        "midnight-gala-lilias",
+        "immortal-wukong",
+        "eternal-wanderer-ludwig",
+        "requiem-roana"
+      ],
+      "list2": [
+        "landy",
+        "pavel"
+      ],
+      "dd": true
+    },
+    {
+      "id": "milim",
+      "list1": [
+        "apocalypse-ravi",
+        "destina",
+        "faithless-lidica",
+        "kawerik",
+        "maid-chloe",
+        "mort",
+        "roana",
+        "ruele-of-light",
+        "sez",
+        "solitaria-of-the-snow",
+        "assassin-coli",
+        "tempest-surin",
+        "allrounder-wanda",
+        "command-model-laika",
+        "peira",
+        "arunka",
+        "aewinter",
+        "last-piece-karin",
+        "sea-phantom-politis",
+        "shalltear",
+        "genesis-ras",
+        "setsuka"
+      ],
+      "list2": [
+        "arbiter-vildred",
+        "celine",
+        "landy",
+        "mercedes",
+        "aria"
+      ],
+      "dd": true
+    },
+    {
+      "id": "moon-bunny-dominiel",
+      "list1": [
+        "desert-jewel-basar",
+        "specter-tenebria",
+        "top-model-luluca",
+        "yuna",
+        "blood-blade-karin",
+        "challenger-dominiel",
+        "ran",
+        "milim",
+        "zahhak",
+        "lionheart-cermia",
+        "jacko",
+        "lua",
+        "last-piece-karin",
+        "lethe",
+        "veronica",
+        "festive-eda"
+      ],
+      "list2": [
+        "summertime-iseria",
+        "conqueror-lilias",
+        "peira",
+        "death-dealer-ray",
+        "amid",
+        "nahkwol",
+        "eternal-wanderer-ludwig"
+      ],
+      "dd": false
+    },
+    {
+      "id": "operator-sigret",
+      "list1": [
+        "fallen-cecilia",
+        "last-rider-krau",
+        "eaton",
+        "researcher-carrot",
+        "hwayoung",
+        "unbound-knight-arowell"
+      ],
+      "list2": [],
+      "dd": true
+    },
+    {
+      "id": "zahhak",
+      "list1": [
+        "blood-moon-haste",
+        "choux",
+        "dark-corvus",
+        "last-rider-krau",
+        "assassin-cartuja",
+        "mirsa",
+        "milim",
+        "lethe",
+        "urban-shadow-choux",
+        "laia",
+        "dragon-bride-senya",
+        "genesis-ras"
+      ],
+      "list2": [
+        "remnant-violet",
+        "specimen-sez",
+        "violet",
+        "savior-adin"
+      ],
+      "dd": true
+    },
+    {
+      "id": "yulha",
+      "list1": [
+        "arbiter-vildred",
+        "celine",
+        "charlotte",
+        "choux",
+        "kise",
+        "last-rider-krau",
+        "little-queen-charlotte",
+        "martial-artist-ken",
+        "pavel",
+        "remnant-violet",
+        "specimen-sez",
+        "top-model-luluca",
+        "vildred",
+        "violet",
+        "cidd",
+        "mercedes",
+        "mirsa",
+        "straze",
+        "rem",
+        "closer-charles",
+        "rimuru",
+        "milim",
+        "lionheart-cermia",
+        "aria",
+        "roy-mustang",
+        "savior-adin",
+        "zio",
+        "lone-crescent-bellona",
+        "architect-laika",
+        "benimaru",
+        "navy-captain-landy",
+        "abyssal-yufine",
+        "shalltear",
+        "dragon-bride-senya",
+        "argent-waves-hwayoung",
+        "sylvan-sage-vivian",
+        "spirit-eye-celine",
+        "tori"
+      ],
+      "list2": [
+        "frieren",
+        "fern"
+      ],
+      "dd": false
+    },
+    {
+      "id": "watcher-schuri",
+      "list1": [
+        "apocalypse-ravi",
+        "blood-moon-haste",
+        "designer-lilibet",
+        "krau",
+        "martial-artist-ken",
+        "ravi",
+        "armin",
+        "fighter-maya",
+        "edward-elric",
+        "abyssal-yufine",
+        "new-kid-adin",
+        "remnant-violet",
+        "afternoon-soak-flan",
+        "violet",
+        "savior-adin",
+        "aekarina"
+      ],
+      "list2": [],
+      "dd": true
+    },
+    {
+      "id": "wanda",
+      "list1": [],
+      "list2": [],
+      "dd": false
+    },
+    {
+      "id": "unbound-knight-arowell",
+      "list1": [
+        "arbiter-vildred",
+        "archdemons-shadow",
+        "charlotte",
+        "eda",
+        "kawerik",
+        "kise",
+        "last-rider-krau",
+        "ludwig",
+        "mediator-kawerik",
+        "pavel",
+        "seaside-bellona",
+        "sez",
+        "vildred",
+        "cidd",
+        "mercedes",
+        "milim",
+        "spirit-eye-celine",
+        "zahhak",
+        "lionheart-cermia",
+        "commander-pavel",
+        "roy-mustang",
+        "lone-crescent-bellona",
+        "benimaru",
+        "last-piece-karin",
+        "requiem-roana",
+        "navy-captain-landy",
+        "eternal-wanderer-ludwig",
+        "jenua"
+      ],
+      "list2": [],
+      "dd": false
+    },
+    {
+      "id": "troublemaker-crozet",
+      "list1": [
+        "arbiter-vildred",
+        "briar-witch-iseria",
+        "eda",
+        "kawerik",
+        "kayron",
+        "kise",
+        "operator-sigret",
+        "pavel",
+        "remnant-violet",
+        "top-model-luluca",
+        "vildred",
+        "assassin-cidd",
+        "challenger-dominiel",
+        "cidd",
+        "mercedes",
+        "milim",
+        "zahhak",
+        "conqueror-lilias",
+        "command-model-laika",
+        "peira",
+        "sylvan-sage-vivian",
+        "commander-pavel",
+        "immortal-wukong",
+        "navy-captain-landy"
+      ],
+      "list2": [],
+      "dd": false
+    },
+    {
+      "id": "top-model-luluca",
+      "list1": [
+        "apocalypse-ravi",
+        "blood-moon-haste",
+        "destina",
+        "maid-chloe",
+        "ruele-of-light",
+        "seaside-bellona",
+        "mercedes",
+        "spirit-eye-celine",
+        "midnight-gala-lilias",
+        "tempest-surin"
+      ],
+      "list2": [
+        "arbiter-vildred"
+      ],
+      "dd": true
+    },
+    {
+      "id": "tempest-surin",
+      "list1": [
+        "cerise",
+        "assassin-cidd",
+        "assassin-coli",
+        "cidd",
+        "watcher-schuri",
+        "ran",
+        "zahhak",
+        "midnight-gala-lilias",
+        "shalltear",
+        "celine"
+      ],
+      "list2": [],
+      "dd": true
+    },
+    {
+      "id": "straze",
+      "list1": [
+        "apocalypse-ravi",
+        "blood-moon-haste",
+        "belian",
+        "edward-elric",
+        "savior-adin",
+        "urban-shadow-choux",
+        "silvertide-christy"
+      ],
+      "list2": [
+        "dark-corvus",
+        "fallen-cecilia",
+        "krau",
+        "last-rider-krau",
+        "crimson-armin",
+        "troublemaker-crozet",
+        "adventurer-ras",
+        "eaton",
+        "shadow-knight-pyllis",
+        "yulha",
+        "unbound-knight-arowell",
+        "lethe",
+        "laia",
+        "albedo",
+        "dragon-bride-senya",
+        "boss-arunka",
+        "genesis-ras"
+      ],
+      "dd": true
+    },
+    {
+      "id": "spirit-eye-celine",
+      "list1": [
+        "celine",
+        "operator-sigret",
+        "remnant-violet",
+        "straze",
+        "belian",
+        "zahhak",
+        "savior-adin",
+        "architect-laika",
+        "tori",
+        "successor-taeyou",
+        "argent-waves-hwayoung"
+      ],
+      "list2": [
+        "abyssal-yufine",
+        "bystander-hwayoung"
+      ],
+      "dd": true
+    },
+    {
+      "id": "specter-tenebria",
+      "list1": [
+        "apocalypse-ravi",
+        "charles",
+        "ervalen",
+        "little-queen-charlotte",
+        "top-model-luluca",
+        "challenger-dominiel",
+        "cidd",
+        "inferno-khawazu",
+        "angel-of-light-angelica",
+        "rimuru",
+        "milim",
+        "zahhak",
+        "aewinter",
+        "last-piece-karin",
+        "midnight-gala-lilias",
+        "jenua",
+        "tori",
+        "guard-captain-krau",
+        "disciplinary-prefect-aria",
+        "fern"
+      ],
+      "list2": [
+        "martial-artist-ken",
+        "remnant-violet",
+        "violet",
+        "spirit-eye-celine",
+        "savior-adin"
+      ],
+      "dd": true
+    },
+    {
+      "id": "specimen-sez",
+      "list1": [
+        "apocalypse-ravi",
+        "arbiter-vildred",
+        "destina",
+        "maid-chloe",
+        "ruele-of-light",
+        "mercedes",
+        "spirit-eye-celine",
+        "requiem-roana",
+        "nahkwol",
+        "hellion-lua"
+      ],
+      "list2": [],
+      "dd": true
+    },
+    {
+      "id": "solitaria-of-the-snow",
+      "list1": [
+        "alencia",
+        "apocalypse-ravi",
+        "arbiter-vildred",
+        "specter-tenebria",
+        "violet",
+        "cidd",
+        "straze",
+        "milim",
+        "spirit-eye-celine",
+        "zahhak",
+        "pirate-captain-flan",
+        "unbound-knight-arowell",
+        "midnight-gala-lilias",
+        "jenua",
+        "harsetti"
+      ],
+      "list2": [
+        "archdemons-shadow",
+        "choux",
+        "remnant-violet",
+        "seaside-bellona",
+        "aria",
+        "sylvan-sage-vivian",
+        "ocean-breeze-luluca",
+        "urban-shadow-choux",
+        "afternoon-soak-flan",
+        "fern"
+      ],
+      "dd": false
+    },
+    {
+      "id": "sharun",
+      "list1": [
+        "blood-moon-haste",
+        "dark-corvus",
+        "fallen-cecilia",
+        "krau",
+        "last-rider-krau",
+        "belian",
+        "yulha",
+        "lethe",
+        "urban-shadow-choux",
+        "laia",
+        "albedo",
+        "dragon-bride-senya"
+      ],
+      "list2": [
+        "apocalypse-ravi",
+        "mediator-kawerik",
+        "inheritor-amiki"
+      ],
+      "dd": false
+    },
+    {
+      "id": "shadow-knight-pyllis",
+      "list1": [
+        "alencia",
+        "choux",
+        "kayron",
+        "martial-artist-ken",
+        "mort",
+        "ravi",
+        "seaside-bellona",
+        "senya",
+        "sez",
+        "violet",
+        "armin",
+        "mercedes",
+        "rem",
+        "closer-charles",
+        "belian",
+        "spirit-eye-celine",
+        "conqueror-lilias",
+        "command-model-laika",
+        "aria",
+        "summer-break-charlotte",
+        "commander-pavel",
+        "edward-elric",
+        "savior-adin",
+        "zio",
+        "lone-crescent-bellona",
+        "twisted-eidolon-kayron",
+        "navy-captain-landy",
+        "abyssal-yufine",
+        "afternoon-soak-flan"
+      ],
+      "list2": [],
+      "dd": false
+    },
+    {
+      "id": "sez",
+      "list1": [],
+      "list2": [],
+      "dd": true
+    },
+    {
+      "id": "seaside-bellona",
+      "list1": [
+        "archdemons-shadow",
+        "charlotte",
+        "faithless-lidica",
+        "holiday-yufine",
+        "judge-kise",
+        "kawerik",
+        "politis",
+        "ravi",
+        "tenebria",
+        "closer-charles",
+        "belian",
+        "milim",
+        "aria",
+        "lone-crescent-bellona",
+        "navy-captain-landy",
+        "frieren"
+      ],
+      "list2": [
+        "specter-tenebria"
+      ],
+      "dd": true
+    },
+    {
+      "id": "sage-baal-sezan",
+      "list1": [
+        "arbiter-vildred",
+        "faithless-lidica",
+        "kise",
+        "operator-sigret",
+        "pavel",
+        "top-model-luluca",
+        "vildred",
+        "cidd",
+        "wanderer-silk",
+        "watcher-schuri",
+        "straze",
+        "commander-pavel",
+        "astromancer-elena",
+        "new-moon-luna",
+        "amid",
+        "command-model-laika",
+        "lone-wolf-peira"
+      ],
+      "list2": [
+        "zio"
+      ],
+      "dd": false
+    },
+    {
+      "id": "roy-mustang",
+      "list1": [],
+      "list2": [],
+      "dd": true
+    },
+    {
+      "id": "roana",
+      "list1": [
+        "celine",
+        "cerise",
+        "ervalen",
+        "fairytale-tenebria",
+        "kayron",
+        "lilias",
+        "politis",
+        "ravi",
+        "remnant-violet",
+        "sez",
+        "silver-blade-aramintha",
+        "violet",
+        "benevolent-romann",
+        "kitty-clarissa",
+        "mercedes",
+        "sinful-angelica",
+        "troublemaker-crozet",
+        "adventurer-ras",
+        "ilynav",
+        "helen",
+        "camilla",
+        "closer-charles",
+        "rimuru",
+        "milim",
+        "spirit-eye-celine",
+        "conqueror-lilias",
+        "command-model-laika",
+        "bad-cat-armin",
+        "taeyou",
+        "commander-pavel",
+        "edward-elric",
+        "savior-adin",
+        "ocean-breeze-luluca",
+        "byblis",
+        "laia",
+        "sea-phantom-politis",
+        "albedo",
+        "festive-eda",
+        "harsetti",
+        "hellion-lua"
+      ],
+      "list2": [
+        "alencia",
+        "archdemons-shadow",
+        "charles",
+        "choux",
+        "martial-artist-ken",
+        "mort",
+        "seaside-bellona",
+        "solitaria-of-the-snow",
+        "armin",
+        "champion-zerato",
+        "purrgis",
+        "ains",
+        "kikirat-v2",
+        "rem",
+        "belian",
+        "aria",
+        "lone-crescent-bellona",
+        "twisted-eidolon-kayron",
+        "navy-captain-landy",
+        "abyssal-yufine",
+        "frieren",
+        "setsuka"
+      ],
+      "dd": false
+    },
+    {
+      "id": "rimuru",
+      "list1": [
+        "celine",
+        "charlotte",
+        "choux",
+        "desert-jewel-basar",
+        "kise",
+        "landy",
+        "mediator-kawerik",
+        "seaside-bellona",
+        "ilynav",
+        "emilia",
+        "taeyou",
+        "sylvan-sage-vivian",
+        "moon-bunny-dominiel",
+        "twisted-eidolon-kayron",
+        "navy-captain-landy",
+        "eternal-wanderer-ludwig",
+        "elvira",
+        "bystander-hwayoung",
+        "frieren"
+      ],
+      "list2": [
+        "diene",
+        "maid-chloe",
+        "sez",
+        "tempest-surin",
+        "spirit-eye-celine",
+        "zahhak",
+        "aria",
+        "amid",
+        "midnight-gala-lilias"
+      ],
+      "dd": true
+    },
+    {
+      "id": "researcher-carrot",
+      "list1": [
+        "alencia",
+        "archdemons-shadow",
+        "holiday-yufine",
+        "landy",
+        "pavel",
+        "sage-baal-sezan",
+        "solitaria-of-the-snow",
+        "specter-tenebria",
+        "violet",
+        "belian",
+        "spirit-eye-celine",
+        "command-model-laika",
+        "zio",
+        "midnight-gala-lilias",
+        "shalltear",
+        "immortal-wukong",
+        "frieren"
+      ],
+      "list2": [],
+      "dd": true
+    },
+    {
+      "id": "remnant-violet",
+      "list1": [
+        "ambitious-tywin",
+        "apocalypse-ravi",
+        "arbiter-vildred",
+        "charlotte",
+        "fallen-cecilia",
+        "holiday-yufine",
+        "sage-baal-sezan",
+        "crimson-armin",
+        "fighter-maya",
+        "eaton",
+        "rem",
+        "requiem-roana",
+        "abyssal-yufine",
+        "hellion-lua",
+        "bystander-hwayoung",
+        "boss-arunka"
+      ],
+      "list2": [
+        "belian",
+        "lionheart-cermia"
+      ],
+      "dd": true
+    },
+    {
+      "id": "rem",
+      "list1": [
+        "ambitious-tywin",
+        "charlotte",
+        "dizzy",
+        "eda",
+        "fairytale-tenebria",
+        "holiday-yufine",
+        "kawerik",
+        "kayron",
+        "politis",
+        "ravi",
+        "solitaria-of-the-snow",
+        "adventurer-ras",
+        "summertime-iseria",
+        "belian",
+        "conqueror-lilias",
+        "peira",
+        "jacko",
+        "roy-mustang",
+        "aewinter",
+        "death-dealer-ray",
+        "benimaru",
+        "jenua",
+        "shalltear",
+        "stark",
+        "robin",
+        "guard-captain-krau"
+      ],
+      "list2": [],
+      "dd": true
+    },
+    {
+      "id": "ravi",
+      "list1": [
+        "alencia",
+        "ambitious-tywin",
+        "apocalypse-ravi",
+        "celine",
+        "charles",
+        "landy",
+        "mort",
+        "vildred",
+        "rimuru",
+        "laia",
+        "albedo"
+      ],
+      "list2": [
+        "senya",
+        "immortal-wukong"
+      ],
+      "dd": true
+    },
+    {
+      "id": "pirate-captain-flan",
+      "list1": [
+        "dark-corvus",
+        "designer-lilibet",
+        "landy",
+        "martial-artist-ken",
+        "remnant-violet",
+        "sez",
+        "specter-tenebria",
+        "violet",
+        "chaos-inquisitor",
+        "belian",
+        "roy-mustang",
+        "navy-captain-landy",
+        "shalltear",
+        "frieren"
+      ],
+      "list2": [
+        "tempest-surin",
+        "spirit-eye-celine",
+        "lionheart-cermia",
+        "midnight-gala-lilias"
+      ],
+      "dd": true
+    },
+    {
+      "id": "pavel",
+      "list1": [
+        "martial-artist-ken",
+        "armin",
+        "rem"
+      ],
+      "list2": [],
+      "dd": true
+    },
+    {
+      "id": "arbiter-vildred",
+      "list1": [
+        "celine",
+        "kise",
+        "landy",
+        "vildred",
+        "assassin-cidd",
+        "assassin-coli",
+        "challenger-dominiel",
+        "watcher-schuri",
+        "summertime-iseria",
+        "commander-pavel",
+        "architect-laika",
+        "hellion-lua"
+      ],
+      "list2": [],
+      "dd": true
+    },
+    {
+      "id": "aramintha",
+      "list1": [
+        "celine",
+        "midnight-gala-lilias",
+        "frieren"
+      ],
+      "list2": [],
+      "dd": true
+    },
+    {
+      "id": "arunka",
+      "list1": [
+        "diene",
+        "fallen-cecilia",
+        "last-rider-krau",
+        "martial-artist-ken",
+        "eaton",
+        "aria",
+        "unbound-knight-arowell",
+        "aekarina"
+      ],
+      "list2": [],
+      "dd": true
+    },
+    {
+      "id": "batisse",
+      "list1": [],
+      "list2": [],
+      "dd": true
+    },
+    {
+      "id": "captain-rikoris",
+      "list1": [],
+      "list2": [],
+      "dd": true
+    },
+    {
+      "id": "carmainerose",
+      "list1": [],
+      "list2": [],
+      "dd": false
+    },
+    {
+      "id": "cartuja",
+      "list1": [],
+      "list2": [],
+      "dd": false
+    },
+    {
+      "id": "celestial-mercedes",
+      "list1": [],
+      "list2": [],
+      "dd": true
+    },
+    {
+      "id": "cermia",
+      "list1": [],
+      "list2": [],
+      "dd": true
+    },
+    {
+      "id": "challenger-dominiel",
+      "list1": [],
+      "list2": [],
+      "dd": true
+    },
+    {
+      "id": "chaos-inquisitor",
+      "list1": [],
+      "list2": [],
+      "dd": true
+    },
+    {
+      "id": "chaos-sect-axe",
+      "list1": [
+        "aki",
+        "commander-pavel",
+        "silver-blade-aramintha"
+      ],
+      "list2": [
+        "frieren",
+        "lisette",
+        "harsetti",
+        "mort",
+        "schniel",
+        "aram",
+        "ivana",
+        "lone-crescent-bellona",
+        "uncharted-pioneer-politis",
+        "perfumer-byblis",
+        "estelle",
+        "rhianna-and-luciella"
+      ],
+      "dd": true
+    },
+    {
+      "id": "charles",
+      "list1": [],
+      "list2": [],
+      "dd": true
+    },
+    {
+      "id": "chloe",
+      "list1": [],
+      "list2": [],
+      "dd": true
+    },
+    {
+      "id": "cidd",
+      "list1": [
+        "arbiter-vildred",
+        "eda",
+        "vildred",
+        "watcher-schuri"
+      ],
+      "list2": [],
+      "dd": true
+    },
+    {
+      "id": "clarissa",
+      "list1": [],
+      "list2": [],
+      "dd": true
+    },
+    {
+      "id": "closer-charles",
+      "list1": [
+        "ocean-breeze-luluca",
+        "politis",
+        "celine"
+      ],
+      "list2": [],
+      "dd": true
+    },
+    {
+      "id": "commander-lorina",
+      "list1": [],
+      "list2": [],
+      "dd": true
+    },
+    {
+      "id": "coli",
+      "list1": [],
+      "list2": [],
+      "dd": true
+    },
+    {
+      "id": "commander-pavel",
+      "list1": [],
+      "list2": [],
+      "dd": true
+    },
+    {
+      "id": "corvus",
+      "list1": [],
+      "list2": [],
+      "dd": true
+    },
+    {
+      "id": "eda",
+      "list1": [
+        "jenua",
+        "specter-tenebria",
+        "spirit-eye-celine",
+        "tempest-surin"
+      ],
+      "list2": [],
+      "dd": true
+    },
+    {
+      "id": "enott",
+      "list1": [],
+      "list2": [],
+      "dd": true
+    },
+    {
+      "id": "ervalen",
+      "list1": [],
+      "list2": [],
+      "dd": true
+    },
+    {
+      "id": "fighter-maya",
+      "list1": [],
+      "list2": [],
+      "dd": true
+    },
+    {
+      "id": "free-spirit-tieria",
+      "list1": [],
+      "list2": [],
+      "dd": true
+    },
+    {
+      "id": "furious",
+      "list1": [],
+      "list2": [],
+      "dd": true
+    },
+    {
+      "id": "glenn",
+      "list1": [],
+      "list2": [],
+      "dd": true
+    },
+    {
+      "id": "gloomyrain",
+      "list1": [],
+      "list2": [],
+      "dd": true
+    },
+    {
+      "id": "godmother",
+      "list1": [],
+      "list2": [],
+      "dd": true
+    },
+    {
+      "id": "gunther",
+      "list1": [],
+      "list2": [],
+      "dd": true
+    },
+    {
+      "id": "hataan",
+      "list1": [],
+      "list2": [],
+      "dd": true
+    },
+    {
+      "id": "haste",
+      "list1": [],
+      "list2": [],
+      "dd": true
+    },
+    {
+      "id": "ian",
+      "list1": [],
+      "list2": [],
+      "dd": true
+    },
+    {
+      "id": "ilynav",
+      "list1": [
+        "alencia",
+        "apocalypse-ravi",
+        "dark-corvus",
+        "destina",
+        "fallen-cecilia",
+        "last-rider-krau",
+        "maid-chloe",
+        "roana",
+        "belian",
+        "yulha",
+        "edward-elric",
+        "urban-shadow-choux",
+        "laia",
+        "albedo",
+        "dragon-bride-senya",
+        "disciplinary-prefect-aria"
+      ],
+      "list2": [],
+      "dd": true
+    },
+    {
+      "id": "jacko",
+      "list1": [
+        "arbiter-vildred",
+        "jenua",
+        "laia",
+        "death-dealer-ray",
+        "blood-moon-haste",
+        "spirit-eye-celine",
+        "lone-crescent-bellona",
+        "tempest-surin"
+      ],
+      "list2": [],
+      "dd": false
+    },
+    {
+      "id": "karin",
+      "list1": [],
+      "list2": [],
+      "dd": true
+    },
+    {
+      "id": "kawerik",
+      "list1": [],
+      "list2": [],
+      "dd": true
+    },
+    {
+      "id": "ken",
+      "list1": [],
+      "list2": [],
+      "dd": true
+    },
+    {
+      "id": "kikirat-v2",
+      "list1": [],
+      "list2": [],
+      "dd": true
+    },
+    {
+      "id": "leo",
+      "list1": [],
+      "list2": [],
+      "dd": true
+    },
+    {
+      "id": "lilibet",
+      "list1": [],
+      "list2": [],
+      "dd": true
+    },
+    {
+      "id": "ludwig",
+      "list1": [],
+      "list2": [],
+      "dd": true
+    },
+    {
+      "id": "luluca",
+      "list1": [],
+      "list2": [],
+      "dd": true
+    },
+    {
+      "id": "luna",
+      "list1": [],
+      "list2": [],
+      "dd": true
+    },
+    {
+      "id": "melissa",
+      "list1": [],
+      "list2": [],
+      "dd": true
+    },
+    {
+      "id": "mirsa",
+      "list1": [],
+      "list2": [],
+      "dd": true
+    },
+    {
+      "id": "mort",
+      "list1": [
+        "ambitious-tywin",
+        "aramintha",
+        "blood-moon-haste",
+        "ervalen",
+        "kayron",
+        "maid-chloe",
+        "sage-baal-sezan",
+        "solitaria-of-the-snow",
+        "specimen-sez",
+        "tenebria",
+        "armin",
+        "champion-zerato",
+        "purrgis",
+        "summertime-iseria",
+        "shuna",
+        "peira",
+        "pirate-captain-flan",
+        "jacko",
+        "savior-adin",
+        "abyssal-yufine",
+        "ainz-ooal-gown",
+        "albedo",
+        "hellion-lua",
+        "bystander-hwayoung",
+        "boss-arunka",
+        "witch-of-the-mere-tenebria"
+      ],
+      "list2": [
+        "choux",
+        "martial-artist-ken",
+        "senya",
+        "silver-blade-aramintha",
+        "violet",
+        "blood-blade-karin",
+        "rem",
+        "spirit-eye-celine",
+        "aria",
+        "death-dealer-ray",
+        "twisted-eidolon-kayron",
+        "navy-captain-landy",
+        "fumyr",
+        "inheritor-amiki",
+        "setsuka"
+      ],
+      "dd": true
+    },
+    {
+      "id": "orte",
+      "list1": [],
+      "list2": [],
+      "dd": true
+    },
+    {
+      "id": "purrgis",
+      "list1": [],
+      "list2": [],
+      "dd": true
+    },
+    {
+      "id": "roaming-warrior-leo",
+      "list1": [],
+      "list2": [],
+      "dd": true
+    },
+    {
+      "id": "riza-hawkeye",
+      "list1": [],
+      "list2": [],
+      "dd": true
+    },
+    {
+      "id": "serila",
+      "list1": [],
+      "list2": [],
+      "dd": true
+    },
+    {
+      "id": "sigret",
+      "list1": [],
+      "list2": [],
+      "dd": true
+    },
+    {
+      "id": "silver-blade-aramintha",
+      "list1": [],
+      "list2": [],
+      "dd": true
+    },
+    {
+      "id": "sol",
+      "list1": [
+        "kayron",
+        "jenua"
+      ],
+      "list2": [],
+      "dd": true
+    },
+    {
+      "id": "summer-break-charlotte",
+      "list1": [
+        "specter-tenebria",
+        "top-model-luluca",
+        "lua",
+        "aewinter",
+        "assassin-coli"
+      ],
+      "list2": [],
+      "dd": true
+    },
+    {
+      "id": "summers-disciple-alexa",
+      "list1": [],
+      "list2": [],
+      "dd": true
+    },
+    {
+      "id": "summertime-iseria",
+      "list1": [
+        "remnant-violet",
+        "specimen-sez",
+        "violet",
+        "milim",
+        "spirit-eye-celine",
+        "midnight-gala-lilias",
+        "jenua",
+        "albedo",
+        "inheritor-amiki",
+        "frieren",
+        "setsuka"
+      ],
+      "list2": [],
+      "dd": true
+    },
+    {
+      "id": "sven",
+      "list1": [],
+      "list2": [],
+      "dd": true
+    },
+    {
+      "id": "taeyou",
+      "list1": [
+        "destina",
+        "diene",
+        "elena",
+        "flan",
+        "ruele-of-light",
+        "top-model-luluca",
+        "emilia",
+        "shuna",
+        "spirit-eye-celine",
+        "peira",
+        "aria",
+        "aeningning",
+        "death-dealer-ray",
+        "beehoo",
+        "amid",
+        "architect-laika",
+        "ocean-breeze-luluca",
+        "hellion-lua"
+      ],
+      "list2": [
+        "desert-jewel-basar",
+        "maid-chloe",
+        "mediator-kawerik",
+        "conqueror-lilias",
+        "sea-phantom-politis"
+      ],
+      "dd": true
+    },
+    {
+      "id": "tieria",
+      "list1": [],
+      "list2": [],
+      "dd": true
+    },
+    {
+      "id": "vildred",
+      "list1": [],
+      "list2": [],
+      "dd": true
+    },
+    {
+      "id": "vivian",
+      "list1": [],
+      "list2": [],
+      "dd": true
+    },
+    {
+      "id": "yufine",
+      "list1": [],
+      "list2": [],
+      "dd": true
+    },
+    {
+      "id": "yuna",
+      "list1": [],
+      "list2": [],
+      "dd": true
+    },
+    {
+      "id": "zealot-carmainerose",
+      "list1": [],
+      "list2": [],
+      "dd": true
+    },
+    {
+      "id": "shepherd-jena",
+      "list1": [],
+      "list2": [],
+      "dd": false
+    },
+    {
+      "id": "aekarina",
+      "list1": [
+        "aewinter",
+        "allrounder-wanda",
+        "amid",
+        "aria",
+        "assassin-cartuja",
+        "assassin-cidd",
+        "assassin-coli",
+        "celine",
+        "cermia",
+        "challenger-dominiel",
+        "chaos-inquisitor",
+        "eda",
+        "edward-elric",
+        "hwayoung",
+        "kise",
+        "little-queen-charlotte",
+        "lone-crescent-bellona",
+        "mirsa",
+        "remnant-violet",
+        "sez",
+        "spirit-eye-celine",
+        "sylvan-sage-vivian",
+        "tempest-surin",
+        "top-model-luluca",
+        "violet",
+        "benimaru",
+        "arbiter-vildred",
+        "kawerik",
+        "ravi",
+        "specter-tenebria",
+        "milim",
+        "roy-mustang",
+        "savior-adin",
+        "architect-laika",
+        "last-piece-karin",
+        "navy-captain-landy",
+        "veronica",
+        "midnight-gala-lilias",
+        "jenua",
+        "shalltear",
+        "hellion-lua",
+        "new-kid-adin",
+        "lone-wolf-peira",
+        "frieren",
+        "setsuka",
+        "fern"
+      ],
+      "list2": [
+        "zio",
+        "jacko",
+        "eligos",
+        "afternoon-soak-flan"
+      ],
+      "dd": true
+    },
+    {
+      "id": "basar",
+      "list1": [
+        "alencia",
+        "blood-moon-haste",
+        "briar-witch-iseria",
+        "choux",
+        "ervalen",
+        "kise",
+        "solitaria-of-the-snow",
+        "vivian",
+        "crimson-armin",
+        "allrounder-wanda",
+        "christy",
+        "unbound-knight-arowell",
+        "death-dealer-ray",
+        "twisted-eidolon-kayron",
+        "navy-captain-landy",
+        "urban-shadow-choux",
+        "midnight-gala-lilias",
+        "elvira"
+      ],
+      "list2": [
+        "landy",
+        "last-rider-krau",
+        "rimuru",
+        "aria"
+      ],
+      "dd": false
+    },
+    {
+      "id": "death-dealer-ray",
+      "list1": [
+        "archdemons-shadow",
+        "destina",
+        "mediator-kawerik",
+        "mort",
+        "roana",
+        "troublemaker-crozet",
+        "belian",
+        "shadow-knight-pyllis",
+        "aekarina",
+        "urban-shadow-choux",
+        "abyssal-yufine",
+        "jenua",
+        "albedo",
+        "setsuka",
+        "specimen-sez",
+        "new-kid-adin"
+      ],
+      "list2": [
+        "alencia",
+        "apocalypse-ravi",
+        "blood-moon-haste",
+        "dark-corvus",
+        "fallen-cecilia",
+        "krau",
+        "last-rider-krau",
+        "ravi",
+        "eaton",
+        "yulha",
+        "unbound-knight-arowell",
+        "lethe",
+        "laia",
+        "dragon-bride-senya",
+        "empyrean-ilynav"
+      ],
+      "dd": true
+    },
+    {
+      "id": "crimson-armin",
+      "list1": [
+        "ambitious-tywin",
+        "arbiter-vildred",
+        "celine",
+        "eda",
+        "kayron",
+        "kise",
+        "seaside-bellona",
+        "sez",
+        "top-model-luluca",
+        "vildred",
+        "assassin-cidd",
+        "assassin-coli",
+        "cidd",
+        "tempest-surin",
+        "researcher-carrot",
+        "closer-charles",
+        "lionheart-cermia",
+        "aria",
+        "commander-pavel",
+        "roy-mustang",
+        "zio",
+        "eternal-wanderer-ludwig",
+        "dragon-bride-senya",
+        "blood-blade-karin"
+      ],
+      "list2": [],
+      "dd": false
+    },
+    {
+      "id": "ray",
+      "list1": [],
+      "list2": [],
+      "dd": false
+    },
+    {
+      "id": "cecilia",
+      "list1": [],
+      "list2": [],
+      "dd": false
+    },
+    {
+      "id": "magic-scholar-doris",
+      "list1": [
+        "apocalypse-ravi",
+        "archdemons-shadow",
+        "remnant-violet",
+        "challenger-dominiel",
+        "closer-charles",
+        "abyssal-yufine",
+        "lone-crescent-bellona",
+        "zio",
+        "arbiter-vildred"
+      ],
+      "list2": [],
+      "dd": false
+    },
+    {
+      "id": "aegiselle",
+      "list1": [
+        "choux",
+        "rem"
+      ],
+      "list2": [],
+      "dd": true
+    },
+    {
+      "id": "assassin-coli",
+      "list1": [],
+      "list2": [],
+      "dd": false
+    },
+    {
+      "id": "ains",
+      "list1": [
+        "navy-captain-landy",
+        "senya",
+        "choux",
+        "immortal-wukong"
+      ],
+      "list2": [],
+      "dd": false
+    },
+    {
+      "id": "fairytale-tenebria",
+      "list1": [
+        "blood-moon-haste",
+        "briar-witch-iseria",
+        "charlotte",
+        "choux",
+        "kayron",
+        "last-rider-krau",
+        "blood-blade-karin",
+        "adventurer-ras",
+        "milim",
+        "aria",
+        "roy-mustang",
+        "aekarina",
+        "death-dealer-ray",
+        "abigail",
+        "urban-shadow-choux",
+        "hellion-lua"
+      ],
+      "list2": [],
+      "dd": false
+    },
+    {
+      "id": "iseria",
+      "list1": [],
+      "list2": [],
+      "dd": false
+    },
+    {
+      "id": "lone-crescent-bellona",
+      "list1": [
+        "celine",
+        "holiday-yufine",
+        "landy",
+        "mort",
+        "solitaria-of-the-snow",
+        "specter-tenebria",
+        "assassin-coli",
+        "troublemaker-crozet",
+        "allrounder-wanda",
+        "gunther",
+        "belian",
+        "aria",
+        "aewinter",
+        "last-piece-karin",
+        "shalltear"
+      ],
+      "list2": [
+        "choux",
+        "diene",
+        "senya",
+        "navy-captain-landy",
+        "immortal-wukong"
+      ],
+      "dd": false
+    },
+    {
+      "id": "adlay",
+      "list1": [],
+      "list2": [],
+      "dd": false
+    },
+    {
+      "id": "architect-laika",
+      "list1": [
+        "twisted-eidolon-kayron",
+        "aekarina",
+        "lionheart-cermia",
+        "martial-artist-ken",
+        "ravi",
+        "archdemons-shadow",
+        "aria",
+        "blood-moon-haste"
+      ],
+      "list2": [],
+      "dd": true
+    },
+    {
+      "id": "benimaru",
+      "list1": [
+        "iseria",
+        "pavel",
+        "politis",
+        "specter-tenebria",
+        "top-model-luluca",
+        "yuna",
+        "ran",
+        "milim",
+        "zahhak",
+        "lua",
+        "death-dealer-ray",
+        "festive-eda",
+        "lone-wolf-peira"
+      ],
+      "list2": [
+        "conqueror-lilias",
+        "peira",
+        "nahkwol",
+        "young-senya"
+      ],
+      "dd": true
+    },
+    {
+      "id": "twisted-eidolon-kayron",
+      "list1": [
+        "charlotte",
+        "dizzy",
+        "holiday-yufine",
+        "yuna",
+        "belian",
+        "summer-break-charlotte",
+        "immortal-wukong"
+      ],
+      "list2": [],
+      "dd": true
+    },
+    {
+      "id": "shuna",
+      "list1": [
+        "briar-witch-iseria",
+        "diene",
+        "landy",
+        "last-rider-krau",
+        "mediator-kawerik",
+        "senya",
+        "milim",
+        "conqueror-lilias",
+        "peira",
+        "aria",
+        "architect-laika",
+        "last-piece-karin",
+        "midnight-gala-lilias",
+        "sea-phantom-politis"
+      ],
+      "list2": [],
+      "dd": false
+    },
+    {
+      "id": "eligos",
+      "list1": [
+        "designer-lilibet",
+        "remnant-violet",
+        "specimen-sez",
+        "violet",
+        "milim",
+        "sylvan-sage-vivian",
+        "roy-mustang",
+        "savior-adin",
+        "benimaru",
+        "ocean-breeze-luluca",
+        "urban-shadow-choux",
+        "young-senya",
+        "setsuka"
+      ],
+      "list2": [
+        "afternoon-soak-flan"
+      ],
+      "dd": true
+    },
+    {
+      "id": "lilias",
+      "list1": [
+        "architect-laika",
+        "new-moon-luna",
+        "hellion-lua"
+      ],
+      "list2": [
+        "lua"
+      ],
+      "dd": false
+    },
+    {
+      "id": "last-piece-karin",
+      "list1": [
+        "violet",
+        "assassin-cartuja",
+        "wanderer-silk",
+        "mirsa",
+        "milim",
+        "command-model-laika",
+        "sea-phantom-politis",
+        "festive-eda",
+        "afternoon-soak-flan"
+      ],
+      "list2": [
+        "remnant-violet",
+        "specimen-sez",
+        "sylvan-sage-vivian",
+        "savior-adin",
+        "nahkwol"
+      ],
+      "dd": true
+    },
+    {
+      "id": "abigail",
+      "list1": [
+        "pavel",
+        "specter-tenebria",
+        "top-model-luluca",
+        "yufine",
+        "cidd",
+        "watcher-schuri",
+        "straze",
+        "spirit-eye-celine",
+        "zahhak",
+        "hwayoung",
+        "commander-pavel",
+        "zio",
+        "architect-laika",
+        "last-piece-karin",
+        "laia",
+        "jenua",
+        "shalltear",
+        "dragon-bride-senya",
+        "rinak",
+        "frieren"
+      ],
+      "list2": [
+        "celine",
+        "milim",
+        "jacko",
+        "midnight-gala-lilias"
+      ],
+      "dd": false
+    },
+    {
+      "id": "shalltear",
+      "list1": [
+        "milim",
+        "twisted-eidolon-kayron"
+      ],
+      "list2": [
+        "midnight-gala-lilias",
+        "afternoon-soak-flan",
+        "savior-adin",
+        "specimen-sez",
+        "violet",
+        "remnant-violet"
+      ],
+      "dd": true
+    },
+    {
+      "id": "immortal-wukong",
+      "list1": [
+        "blood-moon-haste",
+        "celine",
+        "choux",
+        "landy",
+        "remnant-violet",
+        "specter-tenebria",
+        "top-model-luluca",
+        "lionheart-cermia",
+        "hwayoung",
+        "commander-pavel",
+        "roy-mustang",
+        "aewinter",
+        "architect-laika",
+        "lethe",
+        "midnight-gala-lilias",
+        "eternal-wanderer-ludwig",
+        "blooming-lidica",
+        "laia",
+        "shalltear",
+        "dragon-bride-senya",
+        "jenua"
+      ],
+      "list2": [],
+      "dd": true
+    },
+    {
+      "id": "ainz-ooal-gown",
+      "list1": [],
+      "list2": [],
+      "dd": true
+    },
+    {
+      "id": "jenua",
+      "list1": [
+        "alencia",
+        "ambitious-tywin",
+        "charlotte",
+        "designer-lilibet",
+        "destina",
+        "last-rider-krau",
+        "belian",
+        "lionheart-cermia",
+        "yulha",
+        "savior-adin",
+        "lone-crescent-bellona",
+        "ocean-breeze-luluca",
+        "urban-shadow-choux",
+        "abyssal-yufine",
+        "laia",
+        "albedo",
+        "dragon-bride-senya",
+        "bystander-hwayoung",
+        "disciplinary-prefect-aria",
+        "genesis-ras"
+      ],
+      "list2": [],
+      "dd": true
+    },
+    {
+      "id": "laia",
+      "list1": [
+        "judge-kise",
+        "martial-artist-ken",
+        "twisted-eidolon-kayron",
+        "abyssal-yufine",
+        "harsetti",
+        "fern",
+        "setsuka"
+      ],
+      "list2": [
+        "lua",
+        "requiem-roana",
+        "nahkwol",
+        "new-moon-luna",
+        "hellion-lua"
+      ],
+      "dd": true
+    },
+    {
+      "id": "blooming-lidica",
+      "list1": [
+        "blood-moon-haste",
+        "last-rider-krau",
+        "savior-adin",
+        "aekarina",
+        "sea-phantom-politis",
+        "aria",
+        "midnight-gala-lilias",
+        "rimuru",
+        "death-dealer-ray"
+      ],
+      "list2": [],
+      "dd": true
+    },
+    {
+      "id": "eternal-wanderer-ludwig",
+      "list1": [
+        "arbiter-vildred",
+        "remnant-violet",
+        "specimen-sez",
+        "violet",
+        "mirsa",
+        "savior-adin",
+        "setsuka"
+      ],
+      "list2": [],
+      "dd": true
+    },
+    {
+      "id": "kane",
+      "list1": [],
+      "list2": [],
+      "dd": true
+    },
+    {
+      "id": "abyssal-yufine",
+      "list1": [
+        "apocalypse-ravi",
+        "celine",
+        "desert-jewel-basar",
+        "designer-lilibet",
+        "diene",
+        "elena",
+        "flan",
+        "holiday-yufine",
+        "kawerik",
+        "mediator-kawerik",
+        "sage-baal-sezan",
+        "silver-blade-aramintha",
+        "top-model-luluca",
+        "yufine",
+        "yuna",
+        "challenger-dominiel",
+        "tempest-surin",
+        "emilia",
+        "summertime-iseria",
+        "closer-charles",
+        "peira",
+        "pirate-captain-flan",
+        "jacko",
+        "aria",
+        "moon-bunny-dominiel",
+        "commander-pavel",
+        "astromancer-elena",
+        "aeningning",
+        "death-dealer-ray",
+        "beehoo",
+        "lone-crescent-bellona",
+        "last-piece-karin",
+        "navy-captain-landy",
+        "midnight-gala-lilias",
+        "byblis",
+        "blooming-lidica",
+        "dragon-king-sharun",
+        "laia",
+        "shalltear",
+        "frida",
+        "lone-wolf-peira",
+        "aram"
+      ],
+      "list2": [
+        "eda",
+        "faithless-lidica",
+        "landy",
+        "auxiliary-lots",
+        "schuri",
+        "aewinter",
+        "aegiselle",
+        "amid",
+        "architect-laika",
+        "requiem-roana",
+        "eternal-wanderer-ludwig"
+      ],
+      "dd": true
+    },
+    {
+      "id": "midnight-gala-lilias",
+      "list1": [
+        "alencia",
+        "ambitious-tywin",
+        "apocalypse-ravi",
+        "blood-moon-haste",
+        "designer-lilibet",
+        "diene",
+        "fallen-cecilia",
+        "last-rider-krau",
+        "belian",
+        "navy-captain-landy",
+        "urban-shadow-choux",
+        "bystander-hwayoung",
+        "disciplinary-prefect-aria",
+        "genesis-ras",
+        "unbound-knight-arowell"
+      ],
+      "list2": [
+        "choux",
+        "krau",
+        "yulha",
+        "lethe",
+        "dragon-bride-senya",
+        "setsuka",
+        "lone-wolf-peira",
+        "boss-arunka",
+        "frieren",
+        "aube",
+        "lidica",
+        "salome",
+        "moon-bunny-dominiel",
+        "ruele-of-light",
+        "spirit-eye-celine",
+        "blooming-lidica",
+        "tori"
+      ],
+      "dd": true
+    },
+    {
+      "id": "urban-shadow-choux",
+      "list1": [
+        "alencia",
+        "apocalypse-ravi",
+        "choux",
+        "mediator-kawerik",
+        "ravi",
+        "eaton",
+        "edward-elric",
+        "unbound-knight-arowell",
+        "aekarina",
+        "albedo",
+        "disciplinary-prefect-aria"
+      ],
+      "list2": [
+        "dark-corvus",
+        "destina",
+        "fallen-cecilia",
+        "krau",
+        "last-rider-krau",
+        "maid-chloe",
+        "roana",
+        "belian",
+        "yulha",
+        "lethe",
+        "laia",
+        "dragon-bride-senya",
+        "empyrean-ilynav",
+        "young-senya",
+        "genesis-ras",
+        "setsuka"
+      ],
+      "dd": true
+    },
+    {
+      "id": "brieg",
+      "list1": [],
+      "list2": [],
+      "dd": true
+    },
+    {
+      "id": "navy-captain-landy",
+      "list1": [
+        "arbiter-vildred",
+        "eda",
+        "faithless-lidica",
+        "holiday-yufine",
+        "kise",
+        "little-queen-charlotte",
+        "remnant-violet",
+        "roana",
+        "specter-tenebria",
+        "top-model-luluca",
+        "vildred",
+        "schuri",
+        "ilynav",
+        "straze",
+        "belian",
+        "milim",
+        "pirate-captain-flan",
+        "sylvan-sage-vivian",
+        "commander-pavel",
+        "roy-mustang",
+        "savior-adin",
+        "death-dealer-ray",
+        "benimaru",
+        "veronica",
+        "abyssal-yufine",
+        "eternal-wanderer-ludwig",
+        "jenua",
+        "shalltear"
+      ],
+      "list2": [
+        "celine",
+        "specimen-sez",
+        "aewinter",
+        "witch-of-the-mere-tenebria"
+      ],
+      "dd": true
+    },
+    {
+      "id": "lethe",
+      "list1": [
+        "blood-moon-haste",
+        "charlotte",
+        "destina",
+        "maid-chloe",
+        "martial-artist-ken",
+        "ravi",
+        "remnant-violet",
+        "roana",
+        "ruele-of-light",
+        "seaside-bellona",
+        "specimen-sez",
+        "general-purrgis",
+        "troublemaker-crozet",
+        "milim",
+        "spirit-eye-celine",
+        "lionheart-cermia",
+        "edward-elric",
+        "savior-adin",
+        "aekarina",
+        "lone-crescent-bellona",
+        "twisted-eidolon-kayron",
+        "navy-captain-landy",
+        "abyssal-yufine",
+        "afternoon-soak-flan",
+        "new-kid-adin",
+        "lone-wolf-peira",
+        "setsuka",
+        "fern"
+      ],
+      "list2": [],
+      "dd": true
+    },
+    {
+      "id": "requiem-roana",
+      "list1": [
+        "ambitious-tywin",
+        "designer-lilibet",
+        "mediator-kawerik",
+        "sage-baal-sezan",
+        "aekarina",
+        "inheritor-amiki",
+        "hellion-lua"
+      ],
+      "list2": [],
+      "dd": true
+    },
+    {
+      "id": "sea-phantom-politis",
+      "list1": [
+        "apocalypse-ravi",
+        "arbiter-vildred",
+        "charlotte",
+        "choux",
+        "designer-lilibet",
+        "ken",
+        "landy",
+        "ravi",
+        "remnant-violet",
+        "seaside-bellona",
+        "violet",
+        "milim",
+        "aria",
+        "sylvan-sage-vivian",
+        "commander-pavel",
+        "roy-mustang",
+        "lone-crescent-bellona",
+        "twisted-eidolon-kayron",
+        "benimaru",
+        "ocean-breeze-luluca",
+        "navy-captain-landy",
+        "urban-shadow-choux",
+        "midnight-gala-lilias",
+        "abyssal-yufine",
+        "afternoon-soak-flan",
+        "young-senya",
+        "setsuka",
+        "fern"
+      ],
+      "list2": [],
+      "dd": false
+    },
+    {
+      "id": "nahkwol",
+      "list1": [
+        "apocalypse-ravi",
+        "arbiter-vildred",
+        "briar-witch-iseria",
+        "charles",
+        "designer-lilibet",
+        "ervalen",
+        "little-queen-charlotte",
+        "mediator-kawerik",
+        "mort",
+        "remnant-violet",
+        "seaside-bellona",
+        "ilynav",
+        "rimuru",
+        "milim",
+        "spirit-eye-celine",
+        "edward-elric",
+        "urban-shadow-choux",
+        "midnight-gala-lilias",
+        "abyssal-yufine",
+        "dragon-king-sharun",
+        "jenua",
+        "dragon-bride-senya",
+        "empyrean-ilynav",
+        "young-senya",
+        "setsuka",
+        "aram"
+      ],
+      "list2": [
+        "archdemons-shadow",
+        "dark-corvus",
+        "martial-artist-ken",
+        "senya",
+        "angel-of-light-angelica",
+        "lone-crescent-bellona",
+        "twisted-eidolon-kayron",
+        "navy-captain-landy"
+      ],
+      "dd": false
+    },
+    {
+      "id": "ocean-breeze-luluca",
+      "list1": [
+        "diene",
+        "maid-chloe",
+        "mediator-kawerik",
+        "top-model-luluca",
+        "emilia",
+        "zahhak",
+        "peira",
+        "lionheart-cermia",
+        "aria",
+        "lua",
+        "aeningning",
+        "aekarina",
+        "last-piece-karin",
+        "midnight-gala-lilias",
+        "new-moon-luna",
+        "hellion-lua"
+      ],
+      "list2": [
+        "conqueror-lilias"
+      ],
+      "dd": false
+    },
+    {
+      "id": "new-moon-luna",
+      "list1": [
+        "apocalypse-ravi",
+        "archdemons-shadow",
+        "celine",
+        "designer-lilibet",
+        "holiday-yufine",
+        "kayron",
+        "landy",
+        "martial-artist-ken",
+        "politis",
+        "ravi",
+        "roana",
+        "seaside-bellona",
+        "senya",
+        "solitaria-of-the-snow",
+        "specter-tenebria",
+        "tywin",
+        "champion-zerato",
+        "general-purrgis",
+        "tempest-surin",
+        "adventurer-ras",
+        "researcher-carrot",
+        "inferno-khawazu",
+        "rem",
+        "closer-charles",
+        "angel-of-light-angelica",
+        "belian",
+        "spirit-eye-celine",
+        "lionheart-cermia",
+        "hasol",
+        "hwayoung",
+        "taeyou",
+        "unbound-knight-arowell",
+        "savior-adin",
+        "aewinter",
+        "death-dealer-ray",
+        "benimaru",
+        "requiem-roana",
+        "abyssal-yufine",
+        "eternal-wanderer-ludwig",
+        "elvira",
+        "dragon-king-sharun",
+        "sea-phantom-politis",
+        "immortal-wukong",
+        "festive-eda",
+        "empyrean-ilynav",
+        "afternoon-soak-flan",
+        "hellion-lua",
+        "young-senya",
+        "fern",
+        "harsetti",
+        "school-nurse-yulha",
+        "genesis-ras",
+        "chaos-sect-axe",
+        "uncharted-pioneer-politis",
+        "ruele-of-light",
+        "aube",
+        "successor-taeyou"
+      ],
+      "list2": [
+        "ambitious-tywin",
+        "arbiter-vildred",
+        "blood-moon-haste",
+        "briar-witch-iseria",
+        "charlotte",
+        "dark-corvus",
+        "fallen-cecilia",
+        "last-rider-krau",
+        "remnant-violet",
+        "aria",
+        "edward-elric",
+        "roy-mustang",
+        "aekarina",
+        "lone-crescent-bellona",
+        "twisted-eidolon-kayron",
+        "navy-captain-landy",
+        "urban-shadow-choux",
+        "midnight-gala-lilias",
+        "jenua",
+        "shalltear",
+        "dragon-bride-senya",
+        "frieren",
+        "setsuka"
+      ],
+      "dd": false
+    },
+    {
+      "id": "dragon-bride-senya",
+      "list1": [
+        "celine",
+        "charlotte",
+        "designer-lilibet",
+        "eda",
+        "kise",
+        "landy",
+        "little-queen-charlotte",
+        "martial-artist-ken",
+        "pavel",
+        "specter-tenebria",
+        "rem",
+        "rimuru",
+        "milim",
+        "spirit-eye-celine",
+        "lionheart-cermia",
+        "sylvan-sage-vivian",
+        "edward-elric",
+        "roy-mustang",
+        "savior-adin",
+        "benimaru",
+        "navy-captain-landy",
+        "abyssal-yufine",
+        "eternal-wanderer-ludwig",
+        "jenua",
+        "shalltear",
+        "afternoon-soak-flan",
+        "hellion-lua",
+        "lone-wolf-peira",
+        "witch-of-the-mere-tenebria",
+        "frieren",
+        "setsuka",
+        "fern"
+      ],
+      "list2": [],
+      "dd": true
+    },
+    {
+      "id": "dragon-king-sharun",
+      "list1": [
+        "aramintha",
+        "mui",
+        "ravi",
+        "solitaria-of-the-snow",
+        "specimen-sez",
+        "tenebria",
+        "armin",
+        "general-purrgis",
+        "troublemaker-crozet",
+        "ains",
+        "doll-maker-pearlhorizon",
+        "summertime-iseria",
+        "command-model-laika",
+        "pirate-captain-flan",
+        "unbound-knight-arowell",
+        "fumyr",
+        "immortal-wukong",
+        "witch-of-the-mere-tenebria"
+      ],
+      "list2": [
+        "ambitious-tywin",
+        "mort",
+        "sage-baal-sezan",
+        "silver-blade-aramintha",
+        "shuna",
+        "aewinter",
+        "death-dealer-ray"
+      ],
+      "dd": false
+    },
+    {
+      "id": "elvira",
+      "list1": [
+        "ken",
+        "summer-break-charlotte",
+        "roy-mustang",
+        "twisted-eidolon-kayron",
+        "benimaru",
+        "brieg"
+      ],
+      "list2": [
+        "apocalypse-ravi",
+        "charlotte",
+        "designer-lilibet",
+        "landy",
+        "ravi",
+        "commander-pavel",
+        "lone-crescent-bellona",
+        "navy-captain-landy",
+        "abyssal-yufine",
+        "setsuka"
+      ],
+      "dd": false
+    },
+    {
+      "id": "albedo",
+      "list1": [
+        "remnant-violet",
+        "sez",
+        "violet",
+        "assassin-cidd",
+        "closer-charles",
+        "ran",
+        "milim",
+        "spirit-eye-celine",
+        "sylvan-sage-vivian",
+        "roy-mustang",
+        "savior-adin",
+        "lone-crescent-bellona",
+        "navy-captain-landy",
+        "midnight-gala-lilias",
+        "shalltear",
+        "argent-waves-hwayoung",
+        "frieren",
+        "fern"
+      ],
+      "list2": [
+        "celine",
+        "eternal-wanderer-ludwig"
+      ],
+      "dd": true
+    },
+    {
+      "id": "byblis",
+      "list1": [
+        "choux",
+        "ervalen",
+        "martial-artist-ken",
+        "mort",
+        "senya",
+        "violet",
+        "armin",
+        "troublemaker-crozet",
+        "rem",
+        "aria",
+        "savior-adin",
+        "twisted-eidolon-kayron",
+        "navy-captain-landy",
+        "albedo",
+        "setsuka"
+      ],
+      "list2": [],
+      "dd": false
+    },
+    {
+      "id": "tywin",
+      "list1": [
+        "ambitious-tywin",
+        "aramintha",
+        "mort",
+        "mui",
+        "ravi",
+        "sage-baal-sezan",
+        "silver-blade-aramintha",
+        "specimen-sez",
+        "tenebria",
+        "general-purrgis",
+        "shuna",
+        "unbound-knight-arowell",
+        "fumyr",
+        "immortal-wukong"
+      ],
+      "list2": [],
+      "dd": false
+    },
+    {
+      "id": "beehoo",
+      "list1": [
+        "midnight-gala-lilias",
+        "jenua",
+        "dragon-bride-senya"
+      ],
+      "list2": [],
+      "dd": false
+    },
+    {
+      "id": "infinite-horizon-achates",
+      "list1": [
+        "archdemons-shadow",
+        "basar",
+        "briar-witch-iseria",
+        "cerise",
+        "dizzy",
+        "fairytale-tenebria",
+        "sage-baal-sezan",
+        "silver-blade-aramintha",
+        "solitaria-of-the-snow",
+        "tenebria",
+        "angel-of-light-angelica",
+        "peira",
+        "sharun",
+        "death-dealer-ray",
+        "beehoo",
+        "fumyr",
+        "blooming-lidica",
+        "dragon-king-sharun",
+        "wandering-prince-cidd",
+        "festive-eda"
+      ],
+      "list2": [
+        "new-moon-luna",
+        "harsetti",
+        "hellion-lua"
+      ],
+      "dd": false
+    },
+    {
+      "id": "assassin-cartuja",
+      "list1": [
+        "zio"
+      ],
+      "list2": [],
+      "dd": false
+    },
+    {
+      "id": "fumyr",
+      "list1": [],
+      "list2": [],
+      "dd": false
+    },
+    {
+      "id": "benevolent-romann",
+      "list1": [
+        "conqueror-lilias",
+        "basar",
+        "flan"
+      ],
+      "list2": [
+        "zio",
+        "sea-phantom-politis"
+      ],
+      "dd": false
+    },
+    {
+      "id": "veronica",
+      "list1": [
+        "vildred",
+        "cidd",
+        "shooting-star-achates",
+        "sinful-angelica",
+        "elvira"
+      ],
+      "list2": [
+        "kayron",
+        "blood-blade-karin",
+        "inheritor-amiki"
+      ],
+      "dd": false
+    },
+    {
+      "id": "wanderer-silk",
+      "list1": [
+        "apocalypse-ravi",
+        "laia",
+        "kayron",
+        "blood-blade-karin"
+      ],
+      "list2": [],
+      "dd": false
+    },
+    {
+      "id": "eaton",
+      "list1": [
+        "vildred",
+        "top-model-luluca",
+        "jacko",
+        "cidd",
+        "challenger-dominiel"
+      ],
+      "list2": [],
+      "dd": false
+    },
+    {
+      "id": "silvertide-christy",
+      "list1": [
+        "zio"
+      ],
+      "list2": [],
+      "dd": false
+    },
+    {
+      "id": "empyrean-ilynav",
+      "list1": [
+        "blood-moon-haste",
+        "choux",
+        "designer-lilibet",
+        "krau",
+        "landy",
+        "last-rider-krau",
+        "little-queen-charlotte",
+        "martial-artist-ken",
+        "remnant-violet",
+        "watcher-schuri",
+        "lionheart-cermia",
+        "hwayoung",
+        "jacko",
+        "yulha",
+        "commander-pavel",
+        "savior-adin",
+        "zio",
+        "architect-laika",
+        "navy-captain-landy",
+        "abyssal-yufine",
+        "successor-taeyou",
+        "guard-captain-krau",
+        "rinak",
+        "disciplinary-prefect-aria",
+        "argent-waves-hwayoung"
+      ],
+      "list2": [
+        "straze",
+        "requiem-roana",
+        "lethe",
+        "midnight-gala-lilias",
+        "eternal-wanderer-ludwig",
+        "laia",
+        "jenua",
+        "dragon-bride-senya",
+        "inheritor-amiki",
+        "genesis-ras"
+      ],
+      "dd": true
+    },
+    {
+      "id": "festive-eda",
+      "list1": [
+        "alencia",
+        "aramintha",
+        "blood-moon-haste",
+        "briar-witch-iseria",
+        "cerise",
+        "charlotte",
+        "fairytale-tenebria",
+        "holiday-yufine",
+        "landy",
+        "last-rider-krau",
+        "politis",
+        "senya",
+        "silver-blade-aramintha",
+        "rimuru",
+        "conqueror-lilias",
+        "peira",
+        "sharun",
+        "lua",
+        "aewinter",
+        "lone-crescent-bellona",
+        "requiem-roana",
+        "navy-captain-landy",
+        "midnight-gala-lilias",
+        "sea-phantom-politis",
+        "immortal-wukong",
+        "empyrean-ilynav",
+        "harsetti"
+      ],
+      "list2": [
+        "hellion-lua",
+        "witch-of-the-mere-tenebria",
+        "frieren"
+      ],
+      "dd": true
+    },
+    {
+      "id": "amid",
+      "list1": [],
+      "list2": [],
+      "dd": false
+    },
+    {
+      "id": "inheritor-amiki",
+      "list1": [
+        "aramintha",
+        "arbiter-vildred",
+        "celine",
+        "charlotte",
+        "eda",
+        "holiday-yufine",
+        "kise",
+        "lidica",
+        "politis",
+        "sez",
+        "jacko",
+        "aria",
+        "summer-break-charlotte",
+        "aekarina",
+        "lone-crescent-bellona",
+        "eligos",
+        "midnight-gala-lilias",
+        "abyssal-yufine",
+        "shalltear",
+        "new-moon-luna",
+        "bystander-hwayoung",
+        "lone-wolf-peira",
+        "tori",
+        "successor-taeyou"
+      ],
+      "list2": [
+        "martial-artist-ken",
+        "specimen-sez",
+        "spirit-eye-celine",
+        "sylvan-sage-vivian",
+        "navy-captain-landy",
+        "afternoon-soak-flan",
+        "new-kid-adin",
+        "frieren",
+        "fern",
+        "setsuka",
+        "argent-waves-hwayoung",
+        "jenua"
+      ],
+      "dd": true
+    },
+    {
+      "id": "harsetti",
+      "list1": [
+        "blood-moon-haste",
+        "briar-witch-iseria",
+        "cerise",
+        "faithless-lidica",
+        "ran",
+        "conqueror-lilias",
+        "command-model-laika",
+        "peira",
+        "lua",
+        "twisted-eidolon-kayron",
+        "navy-captain-landy",
+        "urban-shadow-choux",
+        "midnight-gala-lilias",
+        "nahkwol",
+        "sea-phantom-politis",
+        "new-moon-luna",
+        "hellion-lua",
+        "lone-wolf-peira",
+        "witch-of-the-mere-tenebria",
+        "rinak",
+        "shepherd-of-the-dark-diene",
+        "aram",
+        "genesis-ras",
+        "lone-crescent-bellona"
+      ],
+      "list2": [
+        "little-queen-charlotte",
+        "dark-corvus",
+        "top-model-luluca",
+        "lisette",
+        "mei-lin",
+        "bunny-girl-mafia-yufine"
+      ],
+      "dd": false
+    },
+    {
+      "id": "afternoon-soak-flan",
+      "list1": [
+        "navy-captain-landy",
+        "empyrean-ilynav",
+        "hellion-lua",
+        "alencia",
+        "celine",
+        "destina",
+        "mort",
+        "laia",
+        "young-senya",
+        "schniel",
+        "blooming-lidica"
+      ],
+      "list2": [],
+      "dd": true
+    },
+    {
+      "id": "dizzy",
+      "list1": [],
+      "list2": [],
+      "dd": false
+    },
+    {
+      "id": "schniel",
+      "list1": [
+        "specter-tenebria"
+      ],
+      "list2": [
+        "death-dealer-ray",
+        "sharun"
+      ],
+      "dd": false
+    },
+    {
+      "id": "young-senya",
+      "list1": [
+        "archdemons-shadow",
+        "cerise",
+        "designer-lilibet",
+        "holiday-yufine",
+        "sage-baal-sezan",
+        "senya",
+        "silver-blade-aramintha",
+        "closer-charles",
+        "nahkwol",
+        "schniel",
+        "dragon-king-sharun",
+        "sylvan-sage-vivian"
+      ],
+      "list2": [
+        "briar-witch-iseria",
+        "ran",
+        "peira",
+        "harsetti"
+      ],
+      "dd": false
+    },
+    {
+      "id": "bystander-hwayoung",
+      "list1": [
+        "aramintha",
+        "archdemons-shadow",
+        "briar-witch-iseria",
+        "destina",
+        "dizzy",
+        "elphelt",
+        "fairytale-tenebria",
+        "flan",
+        "mort",
+        "operator-sigret",
+        "politis",
+        "solitaria-of-the-snow",
+        "top-model-luluca",
+        "yufine",
+        "inferno-khawazu",
+        "summertime-iseria",
+        "belian",
+        "ran",
+        "command-model-laika",
+        "peira",
+        "pirate-captain-flan",
+        "jacko",
+        "sylvan-sage-vivian",
+        "sharun",
+        "moon-bunny-dominiel",
+        "unbound-knight-arowell",
+        "lethe",
+        "navy-captain-landy",
+        "infinite-horizon-achates",
+        "nahkwol",
+        "fumyr",
+        "eternal-wanderer-ludwig",
+        "dragon-bride-senya",
+        "festive-eda",
+        "harsetti",
+        "westwind-executioner-schuri",
+        "robin"
+      ],
+      "list2": [
+        "ambitious-tywin",
+        "last-rider-krau",
+        "maid-chloe",
+        "ruele-of-light",
+        "sage-baal-sezan",
+        "silver-blade-aramintha",
+        "benevolent-romann",
+        "blaze-dingo",
+        "angel-of-light-angelica",
+        "lionheart-cermia",
+        "zio",
+        "death-dealer-ray",
+        "architect-laika",
+        "twisted-eidolon-kayron",
+        "blooming-lidica",
+        "dragon-king-sharun",
+        "wandering-prince-cidd",
+        "new-moon-luna",
+        "empyrean-ilynav",
+        "hellion-lua",
+        "witch-of-the-mere-tenebria",
+        "lady-of-the-scales",
+        "genesis-ras"
+      ],
+      "dd": true
+    },
+    {
+      "id": "new-kid-adin",
+      "list1": [
+        "alencia",
+        "ambitious-tywin",
+        "apocalypse-ravi",
+        "blood-moon-haste",
+        "choux",
+        "dark-corvus",
+        "fallen-cecilia",
+        "last-rider-krau",
+        "lidica",
+        "mort",
+        "laia",
+        "dragon-bride-senya",
+        "empyrean-ilynav",
+        "boss-arunka",
+        "disciplinary-prefect-aria",
+        "lone-wolf-peira",
+        "abyssal-yufine",
+        "young-senya",
+        "roana",
+        "destina",
+        "afternoon-soak-flan",
+        "holiday-yufine",
+        "albedo",
+        "argent-waves-hwayoung",
+        "lethe"
+      ],
+      "list2": [
+        "belian",
+        "harsetti"
+      ],
+      "dd": true
+    },
+    {
+      "id": "disciplinary-prefect-aria",
+      "list1": [
+        "briar-witch-iseria",
+        "lidica",
+        "senya",
+        "solitaria-of-the-snow",
+        "specter-tenebria",
+        "ran",
+        "peira",
+        "sylvan-sage-vivian",
+        "roy-mustang",
+        "lua",
+        "death-dealer-ray",
+        "navy-captain-landy",
+        "nahkwol",
+        "blooming-lidica",
+        "festive-eda",
+        "lone-wolf-peira",
+        "spirit-eye-celine"
+      ],
+      "list2": [
+        "eternal-wanderer-ludwig",
+        "new-moon-luna",
+        "witch-of-the-mere-tenebria"
+      ],
+      "dd": true
+    },
+    {
+      "id": "guard-captain-krau",
+      "list1": [
+        "last-rider-krau",
+        "remnant-violet",
+        "specimen-sez",
+        "violet",
+        "tempest-surin",
+        "yulha",
+        "savior-adin",
+        "twisted-eidolon-kayron",
+        "abyssal-yufine",
+        "dragon-bride-senya",
+        "new-kid-adin",
+        "lone-wolf-peira",
+        "boss-arunka",
+        "afternoon-soak-flan"
+      ],
+      "list2": [
+        "martial-artist-ken",
+        "navy-captain-landy"
+      ],
+      "dd": true
+    },
+    {
+      "id": "successor-taeyou",
+      "list1": [],
+      "list2": [],
+      "dd": true
+    },
+    {
+      "id": "tori",
+      "list1": [
+        "blood-moon-haste",
+        "sage-baal-sezan",
+        "silver-blade-aramintha",
+        "summertime-iseria",
+        "pirate-captain-flan",
+        "death-dealer-ray",
+        "ocean-breeze-luluca",
+        "abyssal-yufine",
+        "blooming-lidica",
+        "dragon-king-sharun",
+        "laia",
+        "new-moon-luna",
+        "empyrean-ilynav",
+        "afternoon-soak-flan",
+        "young-senya",
+        "bystander-hwayoung",
+        "successor-taeyou",
+        "witch-of-the-mere-tenebria",
+        "disciplinary-prefect-aria"
+      ],
+      "list2": [],
+      "dd": true
+    },
+    {
+      "id": "rinak",
+      "list1": [
+        "krau",
+        "last-rider-krau",
+        "mort",
+        "remnant-violet",
+        "spirit-eye-celine",
+        "aria",
+        "yulha",
+        "sylvan-sage-vivian",
+        "aekarina",
+        "midnight-gala-lilias",
+        "abyssal-yufine",
+        "laia",
+        "dragon-bride-senya",
+        "bystander-hwayoung",
+        "tori",
+        "boss-arunka",
+        "argent-waves-hwayoung",
+        "witch-of-the-mere-tenebria",
+        "genesis-ras",
+        "frieren",
+        "fern",
+        "urban-shadow-choux"
+      ],
+      "list2": [],
+      "dd": true
+    },
+    {
+      "id": "robin",
+      "list1": [],
+      "list2": [],
+      "dd": true
+    },
+    {
+      "id": "argent-waves-hwayoung",
+      "list1": [
+        "designer-lilibet",
+        "last-rider-krau",
+        "lionheart-cermia",
+        "abyssal-yufine",
+        "bystander-hwayoung",
+        "guard-captain-krau",
+        "boss-arunka",
+        "aekarina"
+      ],
+      "list2": [],
+      "dd": true
+    },
+    {
+      "id": "witch-of-the-mere-tenebria",
+      "list1": [
+        "blood-moon-haste",
+        "desert-jewel-basar",
+        "diene",
+        "fallen-cecilia",
+        "krau",
+        "landy",
+        "last-rider-krau",
+        "maid-chloe",
+        "tywin",
+        "spirit-eye-celine",
+        "aria",
+        "death-dealer-ray",
+        "midnight-gala-lilias",
+        "laia",
+        "empyrean-ilynav",
+        "afternoon-soak-flan",
+        "young-senya",
+        "tori",
+        "boss-arunka",
+        "aram",
+        "setsuka"
+      ],
+      "list2": [],
+      "dd": true
+    },
+    {
+      "id": "lone-wolf-peira",
+      "list1": [
+        "spirit-eye-celine",
+        "sylvan-sage-vivian",
+        "midnight-gala-lilias",
+        "new-moon-luna",
+        "afternoon-soak-flan",
+        "tori",
+        "setsuka",
+        "frieren"
+      ],
+      "list2": [],
+      "dd": false
+    },
+    {
+      "id": "boss-arunka",
+      "list1": [
+        "specimen-sez",
+        "spirit-eye-celine",
+        "zahhak",
+        "sylvan-sage-vivian",
+        "midnight-gala-lilias",
+        "afternoon-soak-flan",
+        "tori",
+        "rinak"
+      ],
+      "list2": [
+        "dark-corvus",
+        "little-queen-charlotte",
+        "top-model-luluca",
+        "setsuka",
+        "frieren",
+        "genesis-ras",
+        "mort",
+        "elvira",
+        "notos",
+        "monarch-of-the-sword-iseria",
+        "perfumer-byblis",
+        "lone-wolf-peira"
+      ],
+      "dd": false
+    },
+    {
+      "id": "lidica",
+      "list1": [
+        "empyrean-ilynav",
+        "boss-arunka",
+        "milim",
+        "twisted-eidolon-kayron",
+        "abyssal-yufine"
+      ],
+      "list2": [
+        "afternoon-soak-flan",
+        "sylvan-sage-vivian",
+        "young-senya"
+      ],
+      "dd": false
+    },
+    {
+      "id": "aram",
+      "list1": [],
+      "list2": [
+        "harsetti",
+        "peira",
+        "lidica",
+        "cerise",
+        "blooming-lidica",
+        "command-model-laika",
+        "dragon-king-sharun",
+        "hellion-lua",
+        "conqueror-lilias"
+      ],
+      "dd": false
+    },
+    {
+      "id": "stark",
+      "list1": [],
+      "list2": [],
+      "dd": true
+    },
+    {
+      "id": "fern",
+      "list1": [],
+      "list2": [],
+      "dd": true
+    },
+    {
+      "id": "frieren",
+      "list1": [
+        "celine",
+        "dark-corvus",
+        "krau",
+        "specter-tenebria",
+        "straze",
+        "spirit-eye-celine",
+        "sylvan-sage-vivian",
+        "commander-pavel",
+        "midnight-gala-lilias",
+        "eternal-wanderer-ludwig",
+        "empyrean-ilynav",
+        "bystander-hwayoung",
+        "tori",
+        "successor-taeyou",
+        "boss-arunka",
+        "top-model-luluca",
+        "landy",
+        "kise",
+        "lethe",
+        "choux",
+        "genesis-ras"
+      ],
+      "list2": [],
+      "dd": true
+    },
+    {
+      "id": "setsuka",
+      "list1": [
+        "celine",
+        "sage-baal-sezan",
+        "straze",
+        "belian",
+        "aria",
+        "zio",
+        "navy-captain-landy",
+        "abyssal-yufine",
+        "bystander-hwayoung",
+        "tori",
+        "rinak",
+        "frieren",
+        "fern",
+        "guard-captain-krau",
+        "jacko",
+        "alencia",
+        "ran",
+        "top-model-luluca",
+        "lone-wolf-peira",
+        "amid"
+      ],
+      "list2": [],
+      "dd": true
+    },
+    {
+      "id": "genesis-ras",
+      "list1": [
+        "ambitious-tywin",
+        "aramintha",
+        "blood-moon-haste",
+        "dark-corvus",
+        "dizzy",
+        "mort",
+        "sage-baal-sezan",
+        "senya",
+        "silver-blade-aramintha",
+        "solitaria-of-the-snow",
+        "rem",
+        "summertime-iseria",
+        "spirit-eye-celine",
+        "pirate-captain-flan",
+        "jacko",
+        "yulha",
+        "death-dealer-ray",
+        "beehoo",
+        "architect-laika",
+        "twisted-eidolon-kayron",
+        "navy-captain-landy",
+        "fumyr",
+        "blooming-lidica",
+        "dragon-king-sharun",
+        "laia",
+        "jenua",
+        "dragon-bride-senya",
+        "new-moon-luna",
+        "festive-eda",
+        "afternoon-soak-flan",
+        "hellion-lua",
+        "young-senya",
+        "boss-arunka",
+        "disciplinary-prefect-aria"
+      ],
+      "list2": [
+        "witch-of-the-mere-tenebria",
+        "setsuka"
+      ],
+      "dd": true
+    },
+    {
+      "id": "wretched-rose",
+      "list1": [
+        "alencia",
+        "urban-shadow-choux",
+        "death-dealer-ray"
+      ],
+      "list2": [],
+      "dd": false
+    },
+    {
+      "id": "fenne",
+      "list1": [
+        "death-dealer-ray",
+        "urban-shadow-choux"
+      ],
+      "list2": [],
+      "dd": true
+    },
+    {
+      "id": "aither",
+      "list1": [],
+      "list2": [],
+      "dd": false
+    },
+    {
+      "id": "angelica",
+      "list1": [],
+      "list2": [],
+      "dd": false
+    },
+    {
+      "id": "auxiliary-lots",
+      "list1": [],
+      "list2": [],
+      "dd": false
+    },
+    {
+      "id": "baal-sezan",
+      "list1": [],
+      "list2": [],
+      "dd": true
+    },
+    {
+      "id": "bad-cat-armin",
+      "list1": [],
+      "list2": [],
+      "dd": false
+    },
+    {
+      "id": "baiken",
+      "list1": [],
+      "list2": [],
+      "dd": true
+    },
+    {
+      "id": "birgitta",
+      "list1": [],
+      "list2": [],
+      "dd": false
+    },
+    {
+      "id": "blaze-dingo",
+      "list1": [],
+      "list2": [],
+      "dd": false
+    },
+    {
+      "id": "camilla",
+      "list1": [],
+      "list2": [],
+      "dd": false
+    },
+    {
+      "id": "christy",
+      "list1": [],
+      "list2": [],
+      "dd": false
+    },
+    {
+      "id": "doll-maker-pearlhorizon",
+      "list1": [],
+      "list2": [],
+      "dd": true
+    },
+    {
+      "id": "dominiel",
+      "list1": [],
+      "list2": [],
+      "dd": false
+    },
+    {
+      "id": "flan",
+      "list1": [],
+      "list2": [],
+      "dd": false
+    },
+    {
+      "id": "frida",
+      "list1": [],
+      "list2": [],
+      "dd": true
+    },
+    {
+      "id": "guider-aither",
+      "list1": [],
+      "list2": [],
+      "dd": true
+    },
+    {
+      "id": "helen",
+      "list1": [],
+      "list2": [],
+      "dd": false
+    },
+    {
+      "id": "hellion-lua",
+      "list1": [],
+      "list2": [],
+      "dd": true
+    },
+    {
+      "id": "hurado",
+      "list1": [],
+      "list2": [],
+      "dd": false
+    },
+    {
+      "id": "judith",
+      "list1": [],
+      "list2": [],
+      "dd": false
+    },
+    {
+      "id": "kitty-clarissa",
+      "list1": [],
+      "list2": [],
+      "dd": false
+    },
+    {
+      "id": "kizuna-ai",
+      "list1": [],
+      "list2": [],
+      "dd": false
+    },
+    {
+      "id": "lucy",
+      "list1": [],
+      "list2": [],
+      "dd": false
+    },
+    {
+      "id": "mascot-hazel",
+      "list1": [],
+      "list2": [],
+      "dd": false
+    },
+    {
+      "id": "mui",
+      "list1": [],
+      "list2": [],
+      "dd": true
+    },
+    {
+      "id": "righteous-thief-roozid",
+      "list1": [],
+      "list2": [],
+      "dd": false
+    },
+    {
+      "id": "rose",
+      "list1": [],
+      "list2": [],
+      "dd": false
+    },
+    {
+      "id": "schuri",
+      "list1": [],
+      "list2": [],
+      "dd": true
+    },
+    {
+      "id": "shooting-star-achates",
+      "list1": [],
+      "list2": [],
+      "dd": false
+    },
+    {
+      "id": "tenebria",
+      "list1": [],
+      "list2": [],
+      "dd": true
+    },
+    {
+      "id": "wandering-prince-cidd",
+      "list1": [],
+      "list2": [],
+      "dd": true
+    },
+    {
+      "id": "westwind-executioner-schuri",
+      "list1": [],
+      "list2": [],
+      "dd": true
+    },
+    {
+      "id": "lady-of-the-scales",
+      "list1": [
+        "briar-witch-iseria",
+        "specimen-sez",
+        "sigret",
+        "lilibet",
+        "maid-chloe",
+        "diene",
+        "emilia",
+        "ray",
+        "desert-jewel-basar",
+        "elvira",
+        "lisette",
+        "notos",
+        "perfumer-byblis"
+      ],
+      "list2": [
+        "frieren",
+        "destina",
+        "infinite-horizon-achates",
+        "bystander-hwayoung",
+        "ivana",
+        "rhianna-and-luciella",
+        "mort",
+        "harsetti",
+        "aube",
+        "politis",
+        "dark-corvus",
+        "little-queen-charlotte",
+        "commander-pavel",
+        "veronica",
+        "hecate"
+      ],
+      "dd": false
+    },
+    {
+      "id": "saria",
+      "list1": [
+        "frieren",
+        "briar-witch-iseria",
+        "sea-phantom-politis",
+        "sage-baal-sezan",
+        "tactical-archetype-coli"
+      ],
+      "list2": [
+        "ruele-of-light",
+        "harsetti",
+        "vildred",
+        "rinak",
+        "bunny-girl-great-detective-moro"
+      ],
+      "dd": true
+    },
+    {
+      "id": "school-nurse-yulha",
+      "list1": [],
+      "list2": [
+        "briar-witch-iseria",
+        "hecate",
+        "dark-corvus",
+        "desert-jewel-basar",
+        "little-queen-charlotte",
+        "elvira",
+        "festive-eda",
+        "argent-waves-hwayoung",
+        "top-model-luluca",
+        "kawerik",
+        "bystander-hwayoung",
+        "faithless-lidica"
+      ],
+      "dd": true
+    },
+    {
+      "id": "swift-flagbearer-sigret",
+      "list1": [],
+      "list2": [],
+      "dd": true
+    },
+    {
+      "id": "sealed-eye-surin",
+      "list1": [],
+      "list2": [],
+      "dd": true
+    },
+    {
+      "id": "hecate",
+      "list1": [],
+      "list2": [],
+      "dd": true
+    },
+    {
+      "id": "shepherd-of-the-dark-diene",
+      "list1": [
+        "destina",
+        "diene",
+        "maid-chloe",
+        "emilia",
+        "ray",
+        "achates",
+        "infinite-horizon-achates",
+        "angelic-montmorancy",
+        "briar-witch-iseria",
+        "desert-jewel-basar",
+        "mediator-kawerik",
+        "school-nurse-yulha"
+      ],
+      "list2": [
+        "belian",
+        "ivana",
+        "genesis-ras",
+        "veronica",
+        "notos",
+        "setsuka",
+        "straze",
+        "spirit-eye-celine",
+        "hecate",
+        "ruele-of-light",
+        "perfumer-byblis",
+        "frieren",
+        "uncharted-pioneer-politis",
+        "mort",
+        "faithless-lidica"
+      ],
+      "dd": false
+    },
+    {
+      "id": "aki",
+      "list1": [],
+      "list2": [],
+      "dd": true
+    },
+    {
+      "id": "monarch-of-the-sword-iseria",
+      "list1": [
+        "arbiter-vildred",
+        "saria"
+      ],
+      "list2": [
+        "mort",
+        "harsetti",
+        "straze",
+        "faithless-lidica",
+        "summer-break-charlotte",
+        "eye-of-the-abyss-fumyr",
+        "aubade-ludwig",
+        "new-moon-luna",
+        "silver-blade-aramintha",
+        "argent-waves-hwayoung",
+        "lidica",
+        "lisette"
+      ],
+      "dd": true
+    },
+    {
+      "id": "ruiza",
+      "list1": [],
+      "list2": [],
+      "dd": true
+    },
+    {
+      "id": "tactical-archetype-coli",
+      "list1": [
+        "harsetti",
+        "zio",
+        "setsuka",
+        "lone-crescent-bellona",
+        "estelle",
+        "perfumer-byblis"
+      ],
+      "list2": [],
+      "dd": true
+    },
+    {
+      "id": "notos",
+      "list1": [
+        "lisette",
+        "aki",
+        "uncharted-pioneer-politis"
+      ],
+      "list2": [
+        "hecate",
+        "faithless-lidica",
+        "briar-witch-iseria",
+        "haru",
+        "ivana",
+        "commander-pavel",
+        "monarch-of-the-sword-iseria",
+        "midnight-gala-lilias",
+        "empyrean-ilynav",
+        "urban-shadow-choux",
+        "bunny-girl-mafia-yufine"
+      ],
+      "dd": false
+    },
+    {
+      "id": "perfumer-byblis",
+      "list1": [
+        "notos",
+        "mediator-kawerik",
+        "frieren",
+        "faithless-lidica",
+        "briar-witch-iseria"
+      ],
+      "list2": [
+        "bystander-hwayoung",
+        "haru",
+        "shepherd-of-the-dark-diene",
+        "unbound-knight-arowell",
+        "genesis-ras",
+        "lisette",
+        "disciplinary-prefect-aria",
+        "aram",
+        "schniel",
+        "ivana",
+        "setsuka",
+        "lone-wolf-peira",
+        "desert-jewel-basar"
+      ],
+      "dd": false
+    },
+    {
+      "id": "salome",
+      "list1": [
+        "lady-of-the-scales",
+        "perfumer-byblis",
+        "frieren",
+        "destina",
+        "diene",
+        "maid-chloe",
+        "emilia",
+        "ray"
+      ],
+      "list2": [
+        "setsuka",
+        "lone-wolf-peira",
+        "estelle",
+        "silvertide-christy",
+        "monarch-of-the-sword-iseria",
+        "disciplinary-prefect-aria",
+        "aube",
+        "faithless-lidica",
+        "lidica"
+      ],
+      "dd": true
+    },
+    {
+      "id": "estelle",
+      "list1": [],
+      "list2": [
+        "mort",
+        "harsetti",
+        "straze",
+        "summer-break-charlotte",
+        "desert-jewel-basar",
+        "lisette",
+        "shepherd-of-the-dark-diene",
+        "bystander-hwayoung",
+        "ivana",
+        "hecate",
+        "midnight-gala-lilias",
+        "rhianna-and-luciella",
+        "faithless-lidica",
+        "frieren"
+      ],
+      "dd": false
+    },
+    {
+      "id": "ivana",
+      "list1": [],
+      "list2": [],
+      "dd": false
+    },
+    {
+      "id": "aubade-ludwig",
+      "list1": [
+        "setsuka",
+        "lone-wolf-peira",
+        "diene",
+        "emilia",
+        "ray",
+        "destina",
+        "maid-chloe",
+        "desert-jewel-basar"
+      ],
+      "list2": [
+        "faithless-lidica",
+        "mediator-kawerik",
+        "silver-blade-aramintha",
+        "belian",
+        "disciplinary-prefect-aria",
+        "sea-phantom-politis",
+        "shepherd-of-the-dark-diene",
+        "lady-of-the-scales",
+        "genesis-ras",
+        "school-nurse-yulha",
+        "mort",
+        "vildred",
+        "tidal-rift-elvira",
+        "lisette",
+        "frieren"
+      ],
+      "dd": true
+    },
+    {
+      "id": "rhianna-and-luciella",
+      "list1": [
+        "lady-of-the-scales",
+        "destina",
+        "diene",
+        "maid-chloe",
+        "emilia",
+        "ray",
+        "achates",
+        "infinite-horizon-achates",
+        "angelic-montmorancy"
+      ],
+      "list2": [
+        "setsuka",
+        "haru",
+        "boss-arunka",
+        "genesis-ras",
+        "little-queen-charlotte",
+        "disciplinary-prefect-aria",
+        "tori",
+        "midnight-gala-lilias",
+        "saria",
+        "silvertide-christy",
+        "troublemaker-crozet",
+        "yulha",
+        "eaton",
+        "briar-witch-iseria",
+        "frieren",
+        "perfumer-byblis",
+        "shepherd-of-the-dark-diene"
+      ],
+      "dd": true
+    },
+    {
+      "id": "acolyte-of-the-end-kayron",
+      "list1": [],
+      "list2": [],
+      "dd": true
+    },
+    {
+      "id": "eye-of-the-abyss-fumyr",
+      "list1": [],
+      "list2": [],
+      "dd": true
+    },
+    {
+      "id": "aube",
+      "list1": [
+        "lady-of-the-scales",
+        "ivana"
+      ],
+      "list2": [
+        "notos",
+        "faithless-lidica",
+        "estelle",
+        "unbound-knight-arowell",
+        "lisette",
+        "perfumer-byblis",
+        "schuri"
+      ],
+      "dd": false
+    },
+    {
+      "id": "tidal-rift-elvira",
+      "list1": [
+        "destina",
+        "diene",
+        "maid-chloe",
+        "emilia",
+        "ray",
+        "schuri",
+        "tactical-archetype-coli"
+      ],
+      "list2": [
+        "silver-blade-aramintha",
+        "mort",
+        "aram",
+        "desert-jewel-basar",
+        "mediator-kawerik",
+        "genesis-ras",
+        "lady-of-the-scales",
+        "shepherd-of-the-dark-diene",
+        "perfumer-byblis",
+        "frieren",
+        "lisette",
+        "wanderer-silk"
+      ],
+      "dd": false
+    },
+    {
+      "id": "uncharted-pioneer-politis",
+      "list1": [],
+      "list2": [
+        "genesis-ras",
+        "young-senya",
+        "saria",
+        "eye-of-the-abyss-fumyr",
+        "frieren",
+        "school-nurse-yulha",
+        "maid-chloe",
+        "argent-waves-hwayoung",
+        "lady-of-the-scales",
+        "spirit-eye-celine",
+        "lisette"
+      ],
+      "dd": false
+    },
+    {
+      "id": "lisette",
+      "list1": [
+        "briar-witch-iseria",
+        "specimen-sez",
+        "sigret",
+        "lilibet"
+      ],
+      "list2": [
+        "commander-pavel",
+        "straze",
+        "jenua",
+        "zahhak"
+      ],
+      "dd": false
+    },
+    {
+      "id": "renoa",
+      "list1": [
+        "lisette",
+        "ruele-of-light",
+        "frieren",
+        "shepherd-of-the-dark-diene",
+        "kawerik"
+      ],
+      "list2": [
+        "school-nurse-yulha",
+        "lady-of-the-scales",
+        "aube"
+      ],
+      "dd": true
+    },
+    {
+      "id": "haru",
+      "list1": [
+        "faithless-lidica"
+      ],
+      "list2": [
+        "genesis-ras",
+        "school-nurse-yulha",
+        "spirit-eye-celine",
+        "aube",
+        "notos",
+        "lady-of-the-scales",
+        "shepherd-of-the-dark-diene",
+        "desert-jewel-basar",
+        "eye-of-the-abyss-fumyr",
+        "tidal-rift-elvira",
+        "lisette",
+        "frieren"
+      ],
+      "dd": true
+    },
+    {
+      "id": "mei-lin",
+      "list1": [],
+      "list2": [],
+      "dd": true
+    },
+    {
+      "id": "bunny-girl-great-detective-moro",
+      "list1": [],
+      "list2": [
+        "lisette",
+        "lady-of-the-scales",
+        "harsetti",
+        "perfumer-byblis",
+        "estelle",
+        "frieren",
+        "belian",
+        "notos",
+        "boss-arunka",
+        "haru",
+        "shepherd-of-the-dark-diene",
+        "briar-witch-iseria"
+      ],
+      "dd": true
+    },
+    {
+      "id": "bunny-girl-mafia-yufine",
+      "list1": [],
+      "list2": [
+        "silver-blade-aramintha",
+        "holiday-yufine",
+        "apocalypse-ravi",
+        "lisette",
+        "lethe"
+      ],
+      "dd": true
+    },
+    {
+      "id": "bunny-girl-maid-cecilia",
+      "list1": [],
+      "list2": [],
+      "dd": false
+    }
+  ]
+}

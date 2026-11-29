@@ -138,3 +138,8 @@ Oito alvos revistos: Specimen Sez, ae-KARINA, Commander Pavel, Lionheart Cermia,
 ## Revisão em lote — Lote 8 (29/11/2026)
 
 Mais oito alvos revistos: Ravi, Silver Blade Aramintha, Urban Shadow Choux, Zahhak, Alencia, Archdemon's Shadow, Architect Laika e Command Model Laika. Silver Blade Aramintha, Urban Shadow Choux, Archdemon's Shadow e Architect Laika foram atualizados com as listas nominativas “Countered by”. Ravi, Zahhak e Command Model Laika ficaram em possíveis devido a amostras pequenas; Alencia teve as relações diretas rebaixadas porque a página atual não nomeia counters específicos. Relatório: `COUNTER_REVIEW_BATCH8_2026.md`.
+
+
+## Revisão em lote — Lote 9 (29/11/2026)
+
+Mais oito alvos revistos: Genesis Ras, Diene, Politis, Seaside Bellona, Solitaria of the Snow, Witch of the Mere Tenebria, Dark Corvus e ae-WINTER. Counters nomeados foram aplicados em `list2` para seis alvos. Seaside Bellona foi mantida conservadora por apenas 66 partidas; ae-WINTER não tem counters hero-específicos nomeados na fonte atual, então as relações diretas antigas foram rebaixadas para possíveis. Relatório: `COUNTER_REVIEW_BATCH9_2026.md`.

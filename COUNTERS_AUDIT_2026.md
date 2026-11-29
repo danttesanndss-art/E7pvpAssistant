@@ -148,3 +148,8 @@ Mais oito alvos revistos: Genesis Ras, Diene, Politis, Seaside Bellona, Solitari
 ## Revisão em lote — Lote 10 (29/11/2026)
 
 Mais oito alvos revistos: Roy Mustang, Shalltear, Cidd, Fairytale Tenebria, Faithless Lidica, Fallen Cecilia, Tempest Surin e Basar. Cidd, Faithless Lidica, Fallen Cecilia e Basar foram alinhados às listas nominativas “Countered by”. Roy Mustang, Shalltear e Fairytale Tenebria foram mantidos como situacionais devido a amostras de 6, 16 e 13 partidas, respectivamente. Tempest Surin ficou conservadora porque a fonte atual disponível para Surin corresponde a outra variante. Relatório: `COUNTER_REVIEW_BATCH10_2026.md`.
+
+
+## Revisão em lote — Lote 11 (29/11/2026)
+
+Mais oito alvos revistos: Last Piece Karin, Lone Wolf Peira, Senya, Straze, Bystander Hwayoung, Closer Charles, Festive Eda e Nahkwol. Lone Wolf Peira, Straze, Bystander Hwayoung e Festive Eda foram alinhados às listas nominativas atuais. Last Piece Karin e Senya têm amostras de 26 e 28 partidas; Nahkwol tem 272 e <0,1% de pick rate; ficaram situacionais. Closer Charles não tem fonte atual confiável, então ficou em revisão situacional. Relatório: `COUNTER_REVIEW_BATCH11_2026.md`.

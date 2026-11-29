@@ -123,3 +123,8 @@ Mais oito alvos revistos: Top Model Luluca, Apocalypse Ravi, Briar Witch Iseria,
 ## Revisão em lote — Lote 5 (29/11/2026)
 
 Mais oito alvos revistos: Laia, Lone Crescent Bellona, Twisted Eidolon Kayron, Holiday Yufine, Kise, Charlotte, Maid Chloe e Destina. Laia, Kise e Destina foram mantidos com counters situacionais devido à amostra muito baixa. O nome “Elvira” na página de Destina foi resolvido para o herói Elvira (Ice Thief), não Tidal Rift Elvira. Relatório: `COUNTER_REVIEW_BATCH5_2026.md`.
+
+
+## Revisão em lote — Lote 6 (29/11/2026)
+
+Mais oito alvos revistos: Dragon Bride Senya, Martial Artist Ken, Sylvan Sage Vivian, Afternoon Soak Flan, Landy, Mediator Kawerik, Ran e Sage Baal & Sezan. MA Ken, Sylvan Sage Vivian e Mediator Kawerik ficaram conservadores em `list1` por amostragem pequena. Relatório: `COUNTER_REVIEW_BATCH6_2026.md`.

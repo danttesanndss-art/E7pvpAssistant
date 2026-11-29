@@ -95,3 +95,8 @@ A inclusão de Chaos Sect Axe, Kawerik e Lua como respostas diretas considera a 
 - Discussão de 03/11/2026 sobre Axe God e Kawerik contra Notos: https://www.reddit.com/r/EpicSeven/comments/1xmknqt/how_we_beating_these_notos_teams_on_foundry/
 
 Counters diretos não significam vitória garantida: velocidade, Effect Resistance, soulburn, artefatos, apoio do time inimigo e ordem de draft ainda podem alterar o resultado.
+
+
+## Revisão em lote — 29/11/2026
+
+Lote 1 revisou 19 alvos prioritários com guias de matchup e amostras RTA recentes. Os counters explícitos foram mantidos em `list2`; relações diretas sem confirmação nos guias foram rebaixadas para `list1`, preservando-as como situacionais. Cadastro externo corrigido para Bunny Girl Mafia Yufine (c7016) e Bunny Girl Maid Cecilia (c5002). Relatório completo: `COUNTER_REVIEW_BATCH1_2026.md`.

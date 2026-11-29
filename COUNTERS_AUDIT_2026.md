@@ -133,3 +133,8 @@ Mais oito alvos revistos: Dragon Bride Senya, Martial Artist Ken, Sylvan Sage Vi
 ## Revisão em lote — Lote 7 (29/11/2026)
 
 Oito alvos revistos: Specimen Sez, ae-KARINA, Commander Pavel, Lionheart Cermia, Mort, Conqueror Lilias, Designer Lilibet e Eternal Wanderer Ludwig. Para ae-KARINA não foram identificados counters nomeados no guia atual e a amostra é de 15 jogos; todas as relações directas anteriores foram rebaixadas para situacionais, sem inventar nomes. Relatório: `COUNTER_REVIEW_BATCH7_2026.md`.
+
+
+## Revisão em lote — Lote 8 (29/11/2026)
+
+Mais oito alvos revistos: Ravi, Silver Blade Aramintha, Urban Shadow Choux, Zahhak, Alencia, Archdemon's Shadow, Architect Laika e Command Model Laika. Silver Blade Aramintha, Urban Shadow Choux, Archdemon's Shadow e Architect Laika foram atualizados com as listas nominativas “Countered by”. Ravi, Zahhak e Command Model Laika ficaram em possíveis devido a amostras pequenas; Alencia teve as relações diretas rebaixadas porque a página atual não nomeia counters específicos. Relatório: `COUNTER_REVIEW_BATCH8_2026.md`.

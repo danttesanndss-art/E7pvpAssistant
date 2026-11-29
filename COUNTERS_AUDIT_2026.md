@@ -100,3 +100,6 @@ Counters diretos não significam vitória garantida: velocidade, Effect Resistan
 ## Revisão em lote — 29/11/2026
 
 Lote 1 revisou 19 alvos prioritários com guias de matchup e amostras RTA recentes. Os counters explícitos foram mantidos em `list2`; relações diretas sem confirmação nos guias foram rebaixadas para `list1`, preservando-as como situacionais. Cadastro externo corrigido para Bunny Girl Mafia Yufine (c7016) e Bunny Girl Maid Cecilia (c5002). Relatório completo: `COUNTER_REVIEW_BATCH1_2026.md`.
+
+
+Correção posterior do Lote 1: Bunny Girl Mafia Yufine foi incluída entre os counters diretos/fortes de Harsetti conforme a lista atual “Best counters” do Epic Helper.

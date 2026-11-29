@@ -1248,16 +1248,15 @@
     },
     {
       "id": "bunny-girl-mafia-yufine",
-      "list1": [
-        "harsetti"
-      ],
+      "list1": [],
       "list2": [
         "silver-blade-aramintha",
         "holiday-yufine",
         "apocalypse-ravi",
         "lisette",
         "lethe",
-        "notos"
+        "notos",
+        "harsetti"
       ],
       "dd": true
     },

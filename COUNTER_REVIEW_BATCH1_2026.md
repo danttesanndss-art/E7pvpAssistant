@@ -106,7 +106,7 @@ Counters diretos/fortes confirmados na fonte: Briar Witch Iseria, Hecate, Dark C
 - Rhianna and Luciella: https://epic7helper.com/hero/rhianna-and-luciella/counters
 - Shepherd of the Dark Diene: https://epic7helper.com/hero/shepherd-of-the-dark-diene/counters
 - Uncharted Pioneer Politis: https://epic7helper.com/hero/uncharted-pioneer-politis/counters
-- Harsetti: https://epic7helper.com/hero/harsetti/counters
+- Harsetti: https://epic7helper.com/hero/harsetti/counters — Best counters inclui Bunny Girl Mafia Yufine
 - Lady of the Scales: https://epic7helper.com/hero/lady-of-the-scales/counters
 - Estelle: https://epic7helper.com/hero/estelle/counters
 - Arbiter Vildred: https://epic7helper.com/hero/arbiter-vildred/counters
@@ -121,3 +121,7 @@ Counters diretos/fortes confirmados na fonte: Briar Witch Iseria, Hecate, Dark C
 - New Moon Luna: https://epic7helper.com/hero/new-moon-luna
 - Bunny Girl Mafia Yufine: https://epic7helper.com/hero/bunny-girl-mafia-yufine
 - School Nurse Yulha: https://epic7helper.com/hero/school-nurse-yulha/counters
+
+
+### Correção adicional: Harsetti
+A lista de melhores counters de Harsetti inclui explicitamente **Bunny Girl Mafia Yufine** (além de Little Queen Charlotte, Dark Corvus, Top Model Luluca, Lisette e Mei Lin). Essa relação foi incluída como direta/forte no `list2` de Bunny Girl Mafia Yufine. Fonte: https://epic7helper.com/hero/harsetti/counters.

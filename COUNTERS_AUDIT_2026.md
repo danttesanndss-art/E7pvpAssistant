@@ -103,3 +103,8 @@ Lote 1 revisou 19 alvos prioritários com guias de matchup e amostras RTA recent
 
 
 Correção posterior do Lote 1: Bunny Girl Mafia Yufine foi incluída entre os counters diretos/fortes de Harsetti conforme a lista atual “Best counters” do Epic Helper.
+
+
+## Revisão em lote — Lote 2 (29/11/2026)
+
+Mais oito alvos foram revisados: Navy Captain Landy, Spirit Eye Celine, Abyssal Yufine, Hellion Lua, Death Dealer Ray, Frieren, Remnant Violet e Aria. Relações ausentes das listas atuais de Best counters/Countered by foram rebaixadas de diretas para situacionais. Aria foi mantida com relações situacionais devido à amostra muito pequena (45 jogos e <0,1% de uso na página atual). Relatório: `COUNTER_REVIEW_BATCH2_2026.md`.

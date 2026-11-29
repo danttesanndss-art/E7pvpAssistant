@@ -67,3 +67,31 @@ As páginas abaixo são guias comunitários de matchup (não material oficial de
 ## Limitações
 
 Counters dependem de build, velocidade, Effect Resistance, artefato, prebans, ordem de draft e composição completa. `list2` significa resposta forte ou direta dentro de drafts plausíveis, não vitória garantida. Relações originais do usuário foram preservadas quando os IDs continuam válidos; listas vazias foram mantidas quando não havia evidência suficiente.
+
+
+## Correção de direção das relações — 29/11/2026
+
+Foi identificada uma incompatibilidade entre a ficha de configuração e a tela Counterpicks. Na ficha de um herói, `list1` e `list2` indicam os inimigos que **aquele herói consegue enfrentar**. Quando o jogador seleciona um inimigo na tela Counterpicks, o aplicativo procura os outros heróis cujas listas mencionam esse inimigo. Portanto, para cadastrar um counter de Notos, a relação correta é adicionar `notos` à ficha do herói counter — e não colocar o nome do counter na ficha de Notos.
+
+A revisão anterior colocou parte dos candidatos na direção errada. Nesta revisão:
+- As **189 relações acrescentadas pela revisão anterior** foram invertidas para a direção esperada pelo aplicativo.
+- A ficha de Notos deixou de conter os próprios candidatos que o derrotam; esses candidatos agora referenciam Notos nas suas listas.
+- O ranking da tela Counterpicks passou a exigir **85% da maior pontuação** para a faixa “Best”, em vez de 66,7%. Com apenas um inimigo, isso diferencia as respostas diretas (peso 2) das opções possíveis (peso 1,5), evitando que as duas classes apareçam juntas em “Best”.
+- A seleção múltipla continua usando pontuação agregada; uma opção situacional que cobre vários inimigos ainda pode subir no ranking total.
+
+### Notos — classificação atualizada
+
+**Counter direto/forte (`list2` do próprio counter):** chaos-sect-axe, kawerik, lua, faithless-lidica, lisette, commander-pavel, briar-witch-iseria, aki, bunny-girl-mafia-yufine, school-nurse-yulha, estelle, arbiter-vildred, hecate.
+
+**Possíveis / condicionais (`list1` do próprio counter):** monarch-of-the-sword-iseria, midnight-gala-lilias, empyrean-ilynav, urban-shadow-choux, setsuka, assassin-cartuja, zahhak, destina, abigail.
+
+A inclusão de Chaos Sect Axe, Kawerik e Lua como respostas diretas considera a manipulação de cooldown: discussões recentes descrevem que os resets impedem Notos de manter ou reativar a postura/Santuário de Batalha. Faithless Lidica também aparece em matchups atuais. Estelle, School Nurse Yulha e Arbiter Vildred foram mantidos pelo contra-jogo específico relatado em guia de kit. As opções situacionais têm sustentação menos uniforme e não foram promovidas a diretas.
+
+**Fontes consultadas para Notos**
+- Epic Helper — counters e matchups atuais: https://epic7helper.com/hero/notos/counters
+- Epic Helper — página de Notos e dados de confrontos: https://epic7helper.com/hero/notos
+- Epic7Tools — counters por mecânica: https://epic7tools.dev/heroes/notos/
+- Reddit r/EpicSeven — discussão de 11/11/2026 sobre Chaos Sect Axe, Kawerik, Lua e reset de cooldown: https://www.reddit.com/r/EpicSeven/comments/1xt2ynh/notos-rant/
+- Discussão de 03/11/2026 sobre Axe God e Kawerik contra Notos: https://www.reddit.com/r/EpicSeven/comments/1xmknqt/how_we_beating_these_notos_teams_on_foundry/
+
+Counters diretos não significam vitória garantida: velocidade, Effect Resistance, soulburn, artefatos, apoio do time inimigo e ordem de draft ainda podem alterar o resultado.

@@ -118,3 +118,8 @@ Mais sete alvos foram revistos: Celine, Peira, Milim, Blood Moon Haste, Savior A
 ## Revisão em lote — Lote 4 (29/11/2026)
 
 Mais oito alvos revistos: Top Model Luluca, Apocalypse Ravi, Briar Witch Iseria, Setsuka, Choux, Violet, Ambitious Tywin e Last Rider Krau. Violet e Ambitious Tywin foram mantidos com counters situacionais por amostragem insuficiente. Last Rider Krau recebeu três opções situacionais de E7 RTA Bot (Arowell, Conqueror Lilias e Savior Adin), com ressalva de amostra reduzida. Relatório: `COUNTER_REVIEW_BATCH4_2026.md`.
+
+
+## Revisão em lote — Lote 5 (29/11/2026)
+
+Mais oito alvos revistos: Laia, Lone Crescent Bellona, Twisted Eidolon Kayron, Holiday Yufine, Kise, Charlotte, Maid Chloe e Destina. Laia, Kise e Destina foram mantidos com counters situacionais devido à amostra muito baixa. O nome “Elvira” na página de Destina foi resolvido para o herói Elvira (Ice Thief), não Tidal Rift Elvira. Relatório: `COUNTER_REVIEW_BATCH5_2026.md`.

@@ -108,3 +108,8 @@ Correção posterior do Lote 1: Bunny Girl Mafia Yufine foi incluída entre os c
 ## Revisão em lote — Lote 2 (29/11/2026)
 
 Mais oito alvos foram revisados: Navy Captain Landy, Spirit Eye Celine, Abyssal Yufine, Hellion Lua, Death Dealer Ray, Frieren, Remnant Violet e Aria. Relações ausentes das listas atuais de Best counters/Countered by foram rebaixadas de diretas para situacionais. Aria foi mantida com relações situacionais devido à amostra muito pequena (45 jogos e <0,1% de uso na página atual). Relatório: `COUNTER_REVIEW_BATCH2_2026.md`.
+
+
+## Revisão em lote — Lote 3 (29/11/2026)
+
+Mais sete alvos foram revistos: Celine, Peira, Milim, Blood Moon Haste, Savior Adin, Jenua e Specter Tenebria. Relações diretas antigas ausentes das listas atuais “Countered by” foram rebaixadas para situacionais; relações nomeadas nas listas atuais foram mantidas/promovidas a diretas. Milim, Peira e Specter Tenebria têm amostras reduzidas e foram sinalizados com baixa confiança estatística. A revisão também acrescentou Maid Chloe e Argent Waves Hwayoung como counters diretos de Uncharted Pioneer Politis, pois a página atual explicitamente os lista. Relatório: `COUNTER_REVIEW_BATCH3_2026.md`.
